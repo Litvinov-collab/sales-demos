@@ -1,0 +1,25 @@
+{
+ "title": "Get fit at Exall Park Recreation Center",
+ "subtitle": "Join us in Dallas for fitness sessions designed to help you stay active and feel better.",
+ "services": [
+  {
+   "name": "Group Fitness Classes",
+   "text": "Work out alongside others with guidance to help you reach your goals."
+  },
+  {
+   "name": "Weight Room Access",
+   "text": "Use our equipment to train at your own pace and build strength."
+  },
+  {
+   "name": "Recreational Sports",
+   "text": "Play team games to stay active and enjoy your time at the center."
+  }
+ ],
+ "why": [
+  "Access to a variety of workout equipment",
+  "Dedicated space for daily physical activity",
+  "Simple way to maintain your health and wellness"
+ ],
+ "cta": "Send us a message on WhatsApp to check our schedule",
+ "source": "ai"
+}

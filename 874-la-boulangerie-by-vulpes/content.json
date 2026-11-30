@@ -1,0 +1,25 @@
+{
+ "title": "Fresh from the oven every morning",
+ "subtitle": "Bread, cakes and pastries baked right here.",
+ "services": [
+  {
+   "name": "Bread & pastries",
+   "text": "Every day"
+  },
+  {
+   "name": "Custom cakes",
+   "text": "For any celebration"
+  },
+  {
+   "name": "Desserts",
+   "text": "With coffee or as a gift"
+  }
+ ],
+ "why": [
+  "Easy to reach by phone or WhatsApp",
+  "Friendly, attentive service",
+  "Proudly serving Dubai"
+ ],
+ "cta": "Order a cake on WhatsApp.",
+ "source": "template2"
+}

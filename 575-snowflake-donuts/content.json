@@ -1,0 +1,25 @@
+{
+ "title": "Start your morning with fresh donuts",
+ "subtitle": "Snowflake Donuts brings simple, sweet treats to Houston for your daily coffee break.",
+ "services": [
+  {
+   "name": "Glazed Donuts",
+   "text": "Classic fluffy donuts made fresh throughout the day for a quick snack."
+  },
+  {
+   "name": "Filled Donuts",
+   "text": "Sweet fruit and cream fillings inside soft dough for a treat."
+  },
+  {
+   "name": "Coffee and Drinks",
+   "text": "Hot coffee to pair with your favorite donut choice."
+  }
+ ],
+ "why": [
+  "Freshly prepared dough throughout the day",
+  "Simple treats for your morning routine",
+  "A sweet spot for a quick break"
+ ],
+ "cta": "Order your donuts by calling us",
+ "source": "ai"
+}

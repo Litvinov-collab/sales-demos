@@ -1,0 +1,25 @@
+{
+ "title": "Authentic paletas and snacks in Dallas",
+ "subtitle": "Come by Rico's for handmade frozen treats and traditional botanas made the way you like them.",
+ "services": [
+  {
+   "name": "Traditional Mexican Paletas",
+   "text": "Fruit-based frozen treats made with fresh ingredients for a cool, refreshing snack."
+  },
+  {
+   "name": "Spicy Botanas",
+   "text": "Classic savory snacks with chili, lime, and salt to hit that craving."
+  },
+  {
+   "name": "Refreshing Aguas Frescas",
+   "text": "Sweet, chilled fruit drinks to pair perfectly with your favorite treat."
+  }
+ ],
+ "why": [
+  "Fresh ingredients in every frozen treat",
+  "Recipes made for authentic flavor",
+  "Relaxed spot for a quick bite"
+ ],
+ "cta": "Come by the shop and pick out your favorite flavor",
+ "source": "ai"
+}

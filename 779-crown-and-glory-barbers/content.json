@@ -1,0 +1,25 @@
+{
+ "title": "Get a haircut that feels right",
+ "subtitle": "We help you look your best with a clean cut and a friendly chat in London",
+ "services": [
+  {
+   "name": "Classic haircut",
+   "text": "A clean look tailored to your hair type and style"
+  },
+  {
+   "name": "Beard trim",
+   "text": "Careful shaping to keep your facial hair neat and tidy"
+  },
+  {
+   "name": "Shave service",
+   "text": "A traditional hot towel shave for a smooth finish"
+  }
+ ],
+ "why": [
+  "A relaxed space for your regular haircut",
+  "Practical cuts that look good every day",
+  "Straightforward service from our barbers"
+ ],
+ "cta": "Book your appointment through WhatsApp",
+ "source": "ai"
+}

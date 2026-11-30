@@ -1,0 +1,25 @@
+{
+ "title": "Build strength and confidence at Street Ninja",
+ "subtitle": "A friendly space in Manchester for young people to move, learn new skills, and get active together",
+ "services": [
+  {
+   "name": "Parkour basics",
+   "text": "Learn to move through obstacles safely with help from our coaches"
+  },
+  {
+   "name": "Strength training",
+   "text": "Build physical power using bodyweight exercises and fun movement games"
+  },
+  {
+   "name": "Group fitness sessions",
+   "text": "Stay active and meet new people during our regular coached workouts"
+  }
+ ],
+ "why": [
+  "Focus on building confidence through movement",
+  "Safe environment for young people to exercise",
+  "Simple workouts that keep you moving"
+ ],
+ "cta": "Message us on WhatsApp to join a session",
+ "source": "ai"
+}

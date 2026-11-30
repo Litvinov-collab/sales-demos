@@ -1,0 +1,25 @@
+{
+ "title": "Simple furniture for a comfortable Phoenix home",
+ "subtitle": "We offer minimal and functional furniture designs to help you make your living space feel calm and organized",
+ "services": [
+  {
+   "name": "Living room furniture",
+   "text": "Sofas and chairs designed for comfort and simple daily use in your house"
+  },
+  {
+   "name": "Bedroom sets",
+   "text": "Beds and dressers that keep your sleeping area clean, tidy, and easy to maintain"
+  },
+  {
+   "name": "Dining tables",
+   "text": "Sturdy tables built for family meals and gatherings at home throughout the week"
+  }
+ ],
+ "why": [
+  "Clean lines that fit any room style",
+  "Functional designs that make your space useful",
+  "Natural materials that last for a long time"
+ ],
+ "cta": "Visit our showroom to see the furniture in person",
+ "source": "ai"
+}

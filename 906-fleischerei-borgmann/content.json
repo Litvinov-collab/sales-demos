@@ -1,0 +1,25 @@
+{
+ "title": "Frisches Fleisch für Ihre tägliche Küche",
+ "subtitle": "Bei Fleischerei Borgmann finden Sie eine handverlesene Auswahl und ehrliche Beratung für Ihren nächsten Einkauf.",
+ "services": [
+  {
+   "name": "Frisches Fleisch",
+   "text": "Wir bieten Ihnen eine Auswahl an Fleisch, das wir täglich für Sie vorbereiten."
+  },
+  {
+   "name": "Hausgemachte Wurstwaren",
+   "text": "Probieren Sie unsere Wurst, die nach klassischen Rezepten bei uns hergestellt wird."
+  },
+  {
+   "name": "Beratung beim Einkauf",
+   "text": "Wir helfen Ihnen gerne bei der Auswahl der richtigen Stücke für Ihr Rezept."
+  }
+ ],
+ "why": [
+  "Fleisch aus handwerklicher Verarbeitung",
+  "Persönliche Beratung bei der Auswahl",
+  "Frische Produkte für Ihre Mahlzeit"
+ ],
+ "cta": "Kommen Sie vorbei und wählen Sie Ihr Fleisch aus.",
+ "source": "ai"
+}

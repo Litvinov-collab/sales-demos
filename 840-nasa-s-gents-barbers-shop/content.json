@@ -1,0 +1,25 @@
+{
+ "title": "Look sharp with a fresh haircut",
+ "subtitle": "Nasa's Gents Barbers Shop in Manchester offers classic haircuts and beard trims for men who value their time.",
+ "services": [
+  {
+   "name": "Classic Haircut",
+   "text": "A clean, tidy cut to keep your style looking fresh and well maintained."
+  },
+  {
+   "name": "Beard Trim",
+   "text": "Keeping your beard sharp with precise trimming and shaping for a neat look."
+  },
+  {
+   "name": "Hot Towel Shave",
+   "text": "A traditional shave using hot towels for a smooth and relaxing grooming experience."
+  }
+ ],
+ "why": [
+  "Experienced barbers who listen to what you want",
+  "A relaxed environment for your regular haircut",
+  "Traditional grooming methods for a clean finish"
+ ],
+ "cta": "Book your appointment online to reserve your chair at the shop.",
+ "source": "ai"
+}

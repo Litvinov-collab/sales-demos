@@ -1,0 +1,25 @@
+{
+ "title": "Bring nature home with fresh flowers",
+ "subtitle": "At La Vender Flowers, we arrange bouquets that help you share your feelings with people you care about.",
+ "services": [
+  {
+   "name": "Fresh floral bouquets",
+   "text": "Seasonal blooms arranged to brighten your space or surprise someone special."
+  },
+  {
+   "name": "Occasion arrangements",
+   "text": "Flowers designed for birthdays, anniversaries, or to make a regular day better."
+  },
+  {
+   "name": "Daily floral delivery",
+   "text": "We bring your chosen arrangement directly to your door at a convenient time."
+  }
+ ],
+ "why": [
+  "We select flowers based on their freshness",
+  "Every bouquet is wrapped with simple care",
+  "We focus on making flower shopping easy"
+ ],
+ "cta": "Message us on WhatsApp to order your flowers for delivery.",
+ "source": "ai"
+}
