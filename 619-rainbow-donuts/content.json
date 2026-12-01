@@ -1,0 +1,25 @@
+{
+ "title": "Coffee worth coming back for",
+ "subtitle": "Fresh roasts, desserts and a place you'll want to stay a little longer.",
+ "services": [
+  {
+   "name": "Coffee & tea",
+   "text": "Classics and signature drinks"
+  },
+  {
+   "name": "Pastries & breakfast",
+   "text": "Baked fresh every day"
+  },
+  {
+   "name": "Takeaway",
+   "text": "Order ahead, skip the line"
+  }
+ ],
+ "why": [
+  "Easy to reach by phone or WhatsApp",
+  "Friendly, attentive service",
+  "Proudly serving Phoenix"
+ ],
+ "cta": "Drop by or message us for today's menu.",
+ "source": "template2"
+}

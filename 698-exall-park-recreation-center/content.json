@@ -1,0 +1,25 @@
+{
+ "title": "Train where you want to come back",
+ "subtitle": "Modern equipment, coaches who get you to your goal, zero attitude.",
+ "services": [
+  {
+   "name": "Gym floor",
+   "text": "Free weights and cardio"
+  },
+  {
+   "name": "Personal training",
+   "text": "A plan for your goal"
+  },
+  {
+   "name": "Group classes",
+   "text": "Team energy"
+  }
+ ],
+ "why": [
+  "Easy to reach by phone or WhatsApp",
+  "Friendly, attentive service",
+  "Proudly serving Dallas"
+ ],
+ "cta": "Book a trial session on WhatsApp.",
+ "source": "template2"
+}
