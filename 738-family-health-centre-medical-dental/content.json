@@ -1,0 +1,25 @@
+{
+ "title": "A smile you'll want to share",
+ "subtitle": "Gentle treatment, a clear plan and dentists who explain every step.",
+ "services": [
+  {
+   "name": "Treatment & checkups",
+   "text": "Cleaning, fillings, exams"
+  },
+  {
+   "name": "Implants & crowns",
+   "text": "Restore your teeth"
+  },
+  {
+   "name": "Cosmetic",
+   "text": "Whitening, veneers"
+  }
+ ],
+ "why": [
+  "Easy to reach by phone or WhatsApp",
+  "Friendly, attentive service",
+  "Proudly serving Toronto"
+ ],
+ "cta": "Book an appointment on WhatsApp.",
+ "source": "template2"
+}
