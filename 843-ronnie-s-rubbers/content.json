@@ -1,0 +1,25 @@
+{
+ "title": "Keep your car safe on Manchester roads",
+ "subtitle": "We handle tyre changes and repairs to keep you moving safely across Manchester without any hassle",
+ "services": [
+  {
+   "name": "Tyre fitting",
+   "text": "We remove worn tyres and fit new ones to match your vehicle specs"
+  },
+  {
+   "name": "Puncture repair",
+   "text": "Bring your tyre in for a check and we will patch it if safe"
+  },
+  {
+   "name": "Wheel balancing",
+   "text": "We balance your wheels to ensure a smooth drive and prevent uneven wear"
+  }
+ ],
+ "why": [
+  "We handle the heavy lifting for you",
+  "Simple advice on what your car needs",
+  "Honest help to get you back driving"
+ ],
+ "cta": "Call us to check our availability for a booking",
+ "source": "ai"
+}

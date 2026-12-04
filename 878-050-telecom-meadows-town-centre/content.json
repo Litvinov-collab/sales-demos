@@ -1,0 +1,25 @@
+{
+ "title": "Simple solutions for your mobile needs",
+ "subtitle": "We help with SIM cards, phone repairs, and top-ups so you stay connected in Dubai.",
+ "services": [
+  {
+   "name": "Mobile phone repairs",
+   "text": "We fix cracked screens and batteries for your daily devices."
+  },
+  {
+   "name": "SIM and top-ups",
+   "text": "Get new SIM cards or add credit to your account."
+  },
+  {
+   "name": "Phone accessories",
+   "text": "Pick up chargers, cables, and cases for your smartphone."
+  }
+ ],
+ "why": [
+  "We listen to what you need",
+  "Straightforward help with your tech issues",
+  "Quick service to get you back on track"
+ ],
+ "cta": "Send us a message on WhatsApp to check availability.",
+ "source": "ai"
+}

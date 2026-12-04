@@ -1,0 +1,25 @@
+{
+ "title": "Get your next tattoo with us",
+ "subtitle": "We work with you to create designs that fit your style and ideas for every session",
+ "services": [
+  {
+   "name": "Custom tattoos",
+   "text": "Bring your ideas and we will draw them for your skin"
+  },
+  {
+   "name": "Cover-ups",
+   "text": "We help you update old tattoos or replace them with new art"
+  },
+  {
+   "name": "Touch-ups",
+   "text": "Come back if you need your existing tattoo refreshed after it heals"
+  }
+ ],
+ "why": [
+  "A clean and comfortable space for your session",
+  "Artists who listen to what you want",
+  "Simple process from consultation to final tattoo"
+ ],
+ "cta": "Message us on Instagram to book your tattoo consultation",
+ "source": "ai"
+}

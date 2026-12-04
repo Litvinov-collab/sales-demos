@@ -1,0 +1,25 @@
+{
+ "title": "Look your best with Merric Barbers",
+ "subtitle": "We offer haircuts and beard trims to keep you looking sharp and feeling comfortable in London.",
+ "services": [
+  {
+   "name": "Haircut",
+   "text": "A simple cut tailored to how you like to wear your hair daily."
+  },
+  {
+   "name": "Beard trim",
+   "text": "Keep your beard neat and tidy with a clean shape and edge up."
+  },
+  {
+   "name": "Full grooming",
+   "text": "A complete service covering both your hair and beard for a refreshed appearance."
+  }
+ ],
+ "why": [
+  "Calm and quiet barbershop atmosphere",
+  "Barbers who listen to your preferences",
+  "Straightforward booking process"
+ ],
+ "cta": "Book your appointment online to pick a time that works for you.",
+ "source": "ai"
+}
