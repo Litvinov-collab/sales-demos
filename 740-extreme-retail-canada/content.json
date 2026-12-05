@@ -1,0 +1,25 @@
+{
+ "title": "Simplify your retail operations in Toronto",
+ "subtitle": "We help local shops manage daily challenges with practical office support and retail planning strategies.",
+ "services": [
+  {
+   "name": "Retail operations support",
+   "text": "We handle the paperwork and planning so you can focus on your customers."
+  },
+  {
+   "name": "Store planning assistance",
+   "text": "Get help organizing your space and improving how you manage your inventory."
+  },
+  {
+   "name": "Business coordination",
+   "text": "We coordinate the details to keep your shop running smoothly every day."
+  }
+ ],
+ "why": [
+  "Practical help for daily retail tasks",
+  "Clear communication about your business needs",
+  "Focus on making your workday easier"
+ ],
+ "cta": "Email us to discuss how we can help your business.",
+ "source": "ai"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "See clearly with the right glasses",
+ "subtitle": "At Optik Beck in Berlin, we help you find glasses or contact lenses that fit your life.",
+ "services": [
+  {
+   "name": "Vision testing",
+   "text": "We check your sight to find the right prescription for your glasses or lenses."
+  },
+  {
+   "name": "Frame selection",
+   "text": "Browse our collection to find frames that fit your face shape and personal style."
+  },
+  {
+   "name": "Lens consultation",
+   "text": "We help you choose the right lenses so you can see clearly and comfortably."
+  }
+ ],
+ "why": [
+  "We listen to your specific vision needs",
+  "Frames for every daily style",
+  "Clear explanation of your prescription options"
+ ],
+ "cta": "Message us on WhatsApp to book your eye test",
+ "source": "ai"
+}

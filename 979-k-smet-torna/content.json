@@ -1,0 +1,25 @@
+{
+ "title": "Get your car parts fixed properly",
+ "subtitle": "We handle machining and mechanical repairs to get your vehicle running smoothly again.",
+ "services": [
+  {
+   "name": "Brake disc resurfacing",
+   "text": "We machine your brake discs to ensure smooth and safe stops."
+  },
+  {
+   "name": "Engine parts machining",
+   "text": "We repair worn engine components to restore proper function."
+  },
+  {
+   "name": "Custom metal parts",
+   "text": "We create or modify small metal parts for your specific repair needs."
+  }
+ ],
+ "why": [
+  "Clear and honest communication about your repairs",
+  "Focus on fixing the actual mechanical issue",
+  "Tools ready for your specific metal work"
+ ],
+ "cta": "Message us on WhatsApp to discuss your repair needs.",
+ "source": "ai"
+}

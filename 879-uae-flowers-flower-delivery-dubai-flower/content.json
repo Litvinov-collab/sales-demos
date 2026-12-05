@@ -1,0 +1,25 @@
+{
+ "title": "Fresh flowers and gifts delivered to you",
+ "subtitle": "We help you share kindness and brighten someone's day with fresh arrangements and thoughtful gifts.",
+ "services": [
+  {
+   "name": "Fresh floral arrangements",
+   "text": "We arrange seasonal flowers for any occasion you have in mind."
+  },
+  {
+   "name": "Cakes and sweets",
+   "text": "Pair your flowers with a cake for a complete gift set."
+  },
+  {
+   "name": "Plants and perfume",
+   "text": "Choose a potted plant or a bottle of perfume to send."
+  }
+ ],
+ "why": [
+  "We deliver flowers and gifts across Dubai",
+  "Fresh items prepared for your order",
+  "Easy ordering process through our shop"
+ ],
+ "cta": "Contact us on WhatsApp to place your order",
+ "source": "ai"
+}
