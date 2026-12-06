@@ -1,0 +1,25 @@
+{
+ "title": "Get back to feeling like yourself again",
+ "subtitle": "At Revival Clinic in Dubai, we help you manage your health concerns with care and clear advice.",
+ "services": [
+  {
+   "name": "General Check-ups",
+   "text": "Routine exams to keep track of your health and catch things early."
+  },
+  {
+   "name": "Health Consultations",
+   "text": "Talk through your symptoms and concerns with someone who listens to you."
+  },
+  {
+   "name": "Recovery Support",
+   "text": "Guidance and care to help you get back to your regular routine."
+  }
+ ],
+ "why": [
+  "We take time to listen to you",
+  "Clear explanations without confusing medical jargon",
+  "Focused on your long-term well-being"
+ ],
+ "cta": "Book your appointment through WhatsApp to discuss your health needs.",
+ "source": "ai"
+}

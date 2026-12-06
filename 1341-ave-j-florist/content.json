@@ -1,0 +1,25 @@
+{
+ "title": "Brighten your day with fresh flowers",
+ "subtitle": "We prepare bouquets for birthdays, celebrations, or just because you want to make someone smile.",
+ "services": [
+  {
+   "name": "Daily flower bouquets",
+   "text": "Fresh stems arranged by hand for your home or a gift."
+  },
+  {
+   "name": "Event floral arrangements",
+   "text": "Flowers for small gatherings and celebrations to set the mood."
+  },
+  {
+   "name": "Seasonal plant options",
+   "text": "Green plants and seasonal blooms to refresh your living space."
+  }
+ ],
+ "why": [
+  "Fresh flowers arrive from the market daily",
+  "Simple ordering process for your convenience",
+  "Thoughtful arrangements for any occasion"
+ ],
+ "cta": "Message us on WhatsApp to place an order for your bouquet.",
+ "source": "ai"
+}

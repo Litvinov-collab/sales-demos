@@ -1,0 +1,25 @@
+{
+ "title": "Fresh seasonal flowers for your home",
+ "subtitle": "At Talented Stems, we create simple arrangements with fresh stems for Manchester homes.",
+ "services": [
+  {
+   "name": "Daily bouquets",
+   "text": "Fresh arrangements to brighten your home or surprise someone special."
+  },
+  {
+   "name": "Event flowers",
+   "text": "Floral designs to add a natural touch to your celebrations."
+  },
+  {
+   "name": "Weekly subscriptions",
+   "text": "Regular deliveries of seasonal stems to keep your space fresh."
+  }
+ ],
+ "why": [
+  "We use only fresh seasonal flowers",
+  "Simple arrangements focusing on natural beauty",
+  "Prepared carefully for lasting freshness"
+ ],
+ "cta": "Message us on WhatsApp to order your flowers",
+ "source": "ai"
+}
