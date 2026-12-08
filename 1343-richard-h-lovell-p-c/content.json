@@ -1,0 +1,25 @@
+{
+ "title": "Resolve your legal issues with confidence",
+ "subtitle": "I help people in New York navigate legal challenges with clarity and straightforward advice",
+ "services": [
+  {
+   "name": "Civil disputes",
+   "text": "Helping you resolve disagreements with others through clear communication and legal guidance"
+  },
+  {
+   "name": "Document review",
+   "text": "I look over your contracts to ensure you understand exactly what you sign"
+  },
+  {
+   "name": "Legal guidance",
+   "text": "Practical advice to help you make informed decisions about your specific situation"
+  }
+ ],
+ "why": [
+  "I explain complex laws in plain English",
+  "You get direct answers to your questions",
+  "Focused attention on your unique situation"
+ ],
+ "cta": "Contact me via phone or email to schedule a consultation about your situation",
+ "source": "ai"
+}

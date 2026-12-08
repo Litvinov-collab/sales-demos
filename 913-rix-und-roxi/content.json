@@ -1,0 +1,25 @@
+{
+ "title": "Handgemachte Unikate für Ihr Zuhause finden",
+ "subtitle": "Bei Rix und Roxi entdecken Sie handgefertigte Stücke, die mit Sorgfalt und Liebe zum Detail entstehen.",
+ "services": [
+  {
+   "name": "Individuelle Anfertigungen",
+   "text": "Wir gestalten Stücke nach Ihren persönlichen Wünschen und Vorstellungen."
+  },
+  {
+   "name": "Reparatur und Pflege",
+   "text": "Bringen Sie Ihre Lieblingsstücke vorbei und wir kümmern uns um den Erhalt."
+  },
+  {
+   "name": "Verkauf von Handwerkswaren",
+   "text": "Stöbern Sie durch unsere aktuelle Auswahl an fertigen Arbeiten in unserer Werkstatt."
+  }
+ ],
+ "why": [
+  "Jedes Stück entsteht in unserer eigenen Werkstatt",
+  "Wir verwenden Materialien, die lange Freude bereiten",
+  "Persönlicher Austausch bei jedem Projekt ist uns wichtig"
+ ],
+ "cta": "Schreiben Sie uns eine Nachricht, um Ihr Anliegen zu besprechen.",
+ "source": "ai"
+}

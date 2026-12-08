@@ -1,0 +1,25 @@
+{
+ "title": "Get clean clothes without the home hassle",
+ "subtitle": "At Las Flores Laundromat in Chicago, we help you get your laundry done quickly in a comfortable space.",
+ "services": [
+  {
+   "name": "Self-service washing",
+   "text": "Use our machines to wash your clothes quickly and efficiently in one go."
+  },
+  {
+   "name": "Powerful drying",
+   "text": "Get your laundry dry in one cycle with our machines."
+  },
+  {
+   "name": "Comfortable waiting area",
+   "text": "Enjoy a clean and quiet space while you wait for your laundry."
+  }
+ ],
+ "why": [
+  "Clean and well maintained machines",
+  "Save time on laundry day",
+  "Simple and straightforward process"
+ ],
+ "cta": "Come by and get your laundry done",
+ "source": "ai"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Get your car looking like new again",
+ "subtitle": "We fix dents, scratches, and damage so you can drive your car with confidence again.",
+ "services": [
+  {
+   "name": "Dent repair",
+   "text": "We smooth out those dents and dings to get your car body straight."
+  },
+  {
+   "name": "Paint matching",
+   "text": "Our team matches the paint color so the repair blends in with your car."
+  },
+  {
+   "name": "Collision repair",
+   "text": "We handle structural repairs to help your vehicle get back on the road safely."
+  }
+ ],
+ "why": [
+  "Clear communication about what your car needs",
+  "Honest work on every repair we take on",
+  "We treat your car like it was our own"
+ ],
+ "cta": "Call or message us to get an estimate for your repair",
+ "source": "ai"
+}
