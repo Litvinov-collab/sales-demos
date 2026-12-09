@@ -1,0 +1,25 @@
+{
+ "title": "Try authentic Peruvian flavors at Aji",
+ "subtitle": "We prepare traditional Peruvian dishes using recipes from home for your lunch or dinner in Los Angeles",
+ "services": [
+  {
+   "name": "Fresh Ceviche and Tiradito",
+   "text": "Fresh fish marinated in citrus juices served with traditional Peruvian spices and peppers"
+  },
+  {
+   "name": "Traditional Hot Entrees",
+   "text": "Hearty dishes like Lomo Saltado featuring stir-fried beef, onions, tomatoes, and crispy fries"
+  },
+  {
+   "name": "Classic Peruvian Beverages",
+   "text": "Enjoy Chicha Morada or other traditional drinks made from authentic ingredients and spices"
+  }
+ ],
+ "why": [
+  "Experience authentic recipes from Peru",
+  "Ingredients chosen for traditional taste",
+  "Comfortable space for meals with friends"
+ ],
+ "cta": "Book your table through our website to reserve a spot for dinner",
+ "source": "ai"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Keep your truck on the road",
+ "subtitle": "We handle repairs and maintenance so your truck stays reliable for every trip you take.",
+ "services": [
+  {
+   "name": "Routine maintenance",
+   "text": "We check your oil, filters, and fluid levels to keep your engine running smoothly."
+  },
+  {
+   "name": "Brake repair",
+   "text": "We inspect and fix your braking system to ensure you can stop safely and reliably."
+  },
+  {
+   "name": "Engine diagnostics",
+   "text": "We use tools to find and fix issues before they become major problems for you."
+  }
+ ],
+ "why": [
+  "We explain what we do clearly",
+  "You talk directly to the mechanic",
+  "We focus on getting the job done right"
+ ],
+ "cta": "Call us to schedule your truck repair",
+ "source": "ai"
+}

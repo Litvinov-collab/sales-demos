@@ -1,0 +1,25 @@
+{
+ "title": "Simplify your tax and accounting matters",
+ "subtitle": "I help you manage your finances and keep your tax documents in order throughout the year.",
+ "services": [
+  {
+   "name": "Tax Preparation",
+   "text": "I prepare and file your tax returns to ensure everything is submitted correctly."
+  },
+  {
+   "name": "Bookkeeping Services",
+   "text": "I track your income and expenses to keep your financial records accurate and clear."
+  },
+  {
+   "name": "Financial Consulting",
+   "text": "Get clear answers to your accounting questions so you can make informed decisions."
+  }
+ ],
+ "why": [
+  "Clear and honest communication",
+  "Careful attention to your documents",
+  "Support for your personal accounting needs"
+ ],
+ "cta": "Send me a message to discuss your accounting needs.",
+ "source": "ai"
+}
