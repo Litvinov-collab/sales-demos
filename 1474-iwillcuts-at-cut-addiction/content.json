@@ -1,0 +1,25 @@
+{
+ "title": "A haircut people notice",
+ "subtitle": "Stylists who listen to what you want — and do exactly that.",
+ "services": [
+  {
+   "name": "Cuts & styling",
+   "text": "Women, men, kids"
+  },
+  {
+   "name": "Color",
+   "text": "From toning to complex techniques"
+  },
+  {
+   "name": "Hair care",
+   "text": "Repair and treatments"
+  }
+ ],
+ "why": [
+  "Easy to reach by phone or WhatsApp",
+  "Friendly, attentive service",
+  "Proudly serving Houston"
+ ],
+ "cta": "Book your time on WhatsApp.",
+ "source": "template2"
+}
