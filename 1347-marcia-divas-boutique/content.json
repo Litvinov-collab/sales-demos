@@ -1,0 +1,25 @@
+{
+ "title": "Find clothes that fit your style",
+ "subtitle": "We help you select outfits that feel comfortable and look great for any occasion in New York.",
+ "services": [
+  {
+   "name": "Personal styling",
+   "text": "We help you pick outfits that match your taste and body type."
+  },
+  {
+   "name": "Wardrobe refresh",
+   "text": "Bring your current clothes and we will help you build new looks."
+  },
+  {
+   "name": "Seasonal arrivals",
+   "text": "Explore our curated selection of new items for the changing weather."
+  }
+ ],
+ "why": [
+  "Comfortable clothes for everyday wear",
+  "Relaxed atmosphere while you shop",
+  "Helpful staff to guide your choices"
+ ],
+ "cta": "Message us on WhatsApp to book a styling session",
+ "source": "ai"
+}

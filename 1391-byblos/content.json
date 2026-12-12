@@ -1,0 +1,25 @@
+{
+ "title": "Relax with Mediterranean food and hookah",
+ "subtitle": "We serve fresh Mediterranean dishes, offer a relaxed atmosphere for drinks, and have space for hookah.",
+ "services": [
+  {
+   "name": "Mediterranean cuisine",
+   "text": "We prepare classic dishes with fresh ingredients for you to enjoy."
+  },
+  {
+   "name": "Hookah lounge",
+   "text": "A quiet area for you to sit back and relax after your meal."
+  },
+  {
+   "name": "Full bar",
+   "text": "Choose from our selection of drinks to pair with your dinner."
+  }
+ ],
+ "why": [
+  "Relaxed atmosphere for a comfortable evening",
+  "Fresh ingredients in every Mediterranean dish",
+  "A space designed for gathering with friends"
+ ],
+ "cta": "Call us to reserve your table",
+ "source": "ai"
+}

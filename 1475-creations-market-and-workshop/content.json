@@ -1,0 +1,25 @@
+{
+ "title": "Find clothes that fit your style",
+ "subtitle": "Visit our Houston shop to browse collections or join a workshop to make your own pieces.",
+ "services": [
+  {
+   "name": "Clothing Market",
+   "text": "Browse our selection of handmade and curated clothing for your everyday wardrobe."
+  },
+  {
+   "name": "Sewing Workshops",
+   "text": "Learn how to make or mend your own garments in our relaxed classes."
+  },
+  {
+   "name": "Custom Alterations",
+   "text": "Bring your clothes in for adjustments so they fit exactly how you want."
+  }
+ ],
+ "why": [
+  "Learn new skills at our weekly workshops",
+  "Find comfortable clothes for everyday wear",
+  "Get help with mending and fitting garments"
+ ],
+ "cta": "Send us a message on WhatsApp to book a workshop or ask about stock.",
+ "source": "ai"
+}

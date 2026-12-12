@@ -1,0 +1,25 @@
+{
+ "title": "Relax with friends at Havana Lounge",
+ "subtitle": "A neighborhood spot in Dallas to unwind with a drink and good company after work.",
+ "services": [
+  {
+   "name": "Signature cocktails",
+   "text": "We mix classic drinks and house specials for your evening."
+  },
+  {
+   "name": "Relaxing atmosphere",
+   "text": "A comfortable space designed for conversation and unwinding."
+  },
+  {
+   "name": "Daily hours",
+   "text": "We are open evenings for when you need a break."
+  }
+ ],
+ "why": [
+  "A quiet place to talk",
+  "Friendly service for every guest",
+  "Drinks made just for you"
+ ],
+ "cta": "Message us on WhatsApp to reserve your table",
+ "source": "ai"
+}
