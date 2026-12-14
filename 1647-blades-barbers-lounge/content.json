@@ -1,0 +1,25 @@
+{
+ "title": "Keep your hair looking clean and tidy",
+ "subtitle": "Come to Blades Barbers Lounge for a fresh trim and a relaxed experience.",
+ "services": [
+  {
+   "name": "Classic Haircut",
+   "text": "A standard cut tailored to how you want your hair to look."
+  },
+  {
+   "name": "Beard Trim",
+   "text": "Keeping your beard neat and shaped to suit your face."
+  },
+  {
+   "name": "Hot Towel Shave",
+   "text": "A traditional shave to leave your skin feeling smooth and refreshed."
+  }
+ ],
+ "why": [
+  "Relax while we take care of your hair",
+  "A friendly space to sit and chat",
+  "We listen to exactly what you want"
+ ],
+ "cta": "Book your appointment online to secure your time slot",
+ "source": "ai"
+}

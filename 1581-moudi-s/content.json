@@ -1,0 +1,25 @@
+{
+ "title": "Fresh bagels for your quick meal",
+ "subtitle": "At Moudi’s, we prepare warm bagels with various fillings so you can grab a quick bite.",
+ "services": [
+  {
+   "name": "Classic Bagels",
+   "text": "Soft buns with a crispy crust for a simple and quick snack."
+  },
+  {
+   "name": "Filled Bagels",
+   "text": "We assemble sandwiches to your taste with meat, cheese, or fresh vegetables."
+  },
+  {
+   "name": "Hot Drinks",
+   "text": "Complete your meal with hot coffee or tea prepared right in front of you."
+  }
+ ],
+ "why": [
+  "We bake fresh bagels every single day",
+  "Your order is ready in just a few minutes",
+  "Easy to carry for a meal on the go"
+ ],
+ "cta": "Stop by Moudi’s and place your order at the counter",
+ "source": "ai"
+}

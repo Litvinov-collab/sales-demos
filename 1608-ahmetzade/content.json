@@ -1,0 +1,25 @@
+{
+ "title": "Fresh desserts for your relaxing break",
+ "subtitle": "Visit Ahmetzade for a cup of coffee and traditional sweets made here in Toronto.",
+ "services": [
+  {
+   "name": "Traditional sweets",
+   "text": "Delicious pastries with nuts, honey, and spices to enjoy with your tea."
+  },
+  {
+   "name": "Aromatic coffee",
+   "text": "We brew classic drinks that pair perfectly with our daily desserts."
+  },
+  {
+   "name": "Cozy space",
+   "text": "A calm place to meet friends or relax after your day."
+  }
+ ],
+ "why": [
+  "Always fresh pastries from simple ingredients",
+  "Relaxed atmosphere for rest and conversation",
+  "Comfortable spot for dessert lovers"
+ ],
+ "cta": "Book a table via WhatsApp to save your spot.",
+ "source": "ai"
+}

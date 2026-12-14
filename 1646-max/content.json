@@ -1,0 +1,25 @@
+{
+ "title": "Get a haircut you actually like",
+ "subtitle": "At Max, we take the time to listen to what you want your hair to look like.",
+ "services": [
+  {
+   "name": "Classic haircuts",
+   "text": "Simple cuts that look good and are easy to manage every single day."
+  },
+  {
+   "name": "Color and highlights",
+   "text": "Subtle shades to refresh your look or cover greys with care for your hair."
+  },
+  {
+   "name": "Wash and styling",
+   "text": "A quick wash and blow dry to help you feel ready for your week."
+  }
+ ],
+ "why": [
+  "We listen to your hair preferences",
+  "A relaxed space for your appointment",
+  "Simple advice on how to manage your hair"
+ ],
+ "cta": "Send a message on WhatsApp to book your appointment with us.",
+ "source": "ai"
+}

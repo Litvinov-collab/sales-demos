@@ -1,0 +1,25 @@
+{
+ "title": "Relax with a cup at Matcha Village",
+ "subtitle": "Come by for a moment of calm and sweet treats at our cozy Los Angeles cafe.",
+ "services": [
+  {
+   "name": "Matcha drinks",
+   "text": "We prepare classic tea, lattes, and custom combinations with various milk options."
+  },
+  {
+   "name": "Fresh desserts",
+   "text": "Pastries and sweets that pair perfectly with the taste of our tea."
+  },
+  {
+   "name": "Quiet atmosphere",
+   "text": "A space where you can sit with a book or chat with friends."
+  }
+ ],
+ "why": [
+  "We use only natural tea powder",
+  "We make desserts without excess sugar",
+  "We provide a comfortable space to relax"
+ ],
+ "cta": "Message us on WhatsApp to reserve a table.",
+ "source": "ai"
+}

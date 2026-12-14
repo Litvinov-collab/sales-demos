@@ -1,0 +1,25 @@
+{
+ "title": "Taste traditional Turkish cuisine at Hayat Cafe",
+ "subtitle": "We prepare warm Turkish dishes and fresh bread for everyone who loves good food in Houston.",
+ "services": [
+  {
+   "name": "Traditional Turkish breakfast",
+   "text": "Start your morning with olives, cheese, and warm fresh bread from our kitchen."
+  },
+  {
+   "name": "Savory meat dishes",
+   "text": "We slow cook our kebabs to bring you authentic flavors and tender meat."
+  },
+  {
+   "name": "Turkish coffee and tea",
+   "text": "Enjoy a cup of hot tea or coffee with a sweet dessert."
+  }
+ ],
+ "why": [
+  "Fresh ingredients used in every recipe",
+  "A warm and welcoming atmosphere for all",
+  "Authentic preparation methods for classic flavors"
+ ],
+ "cta": "Call us to book a table for your dinner.",
+ "source": "ai"
+}

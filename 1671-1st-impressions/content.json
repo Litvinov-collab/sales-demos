@@ -1,0 +1,25 @@
+{
+ "title": "Get a hairstyle you actually like",
+ "subtitle": "At 1st Impressions, we help you find a style that works for your life in Manchester.",
+ "services": [
+  {
+   "name": "Cuts and trims",
+   "text": "We trim and shape your hair to suit your daily life."
+  },
+  {
+   "name": "Colouring",
+   "text": "Refresh your look with natural colours or try something different with our help."
+  },
+  {
+   "name": "Styling",
+   "text": "Get your hair ready for an event or keep it tidy for work."
+  }
+ ],
+ "why": [
+  "We listen to your hair goals",
+  "A relaxed place for your hair appointment",
+  "Simple advice to keep your hair healthy"
+ ],
+ "cta": "Call or message us to book your appointment at 1st Impressions.",
+ "source": "ai"
+}
