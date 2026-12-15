@@ -1,0 +1,25 @@
+{
+ "title": "Get a fresh look at Art Avenue",
+ "subtitle": "We focus on simple, clean haircuts and hair care to help you feel confident every day.",
+ "services": [
+  {
+   "name": "Haircuts",
+   "text": "Precision cuts tailored to your hair type."
+  },
+  {
+   "name": "Hair coloring",
+   "text": "Refresh your look with gentle color products."
+  },
+  {
+   "name": "Styling",
+   "text": "Simple styling for your daily routine."
+  }
+ ],
+ "why": [
+  "We listen to what you actually want",
+  "Friendly space where you can relax",
+  "Focus on healthy hair and maintenance"
+ ],
+ "cta": "Book your appointment via WhatsApp to reserve a time.",
+ "source": "ai"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Kleidung, die wieder richtig gut sitzt",
+ "subtitle": "Wir kürzen, weiten und reparieren Ihre Lieblingsstücke, damit Sie sich darin wieder wohlfühlen.",
+ "services": [
+  {
+   "name": "Hosen und Röcke kürzen",
+   "text": "Wir passen die Länge Ihrer Hosen oder Röcke genau an Ihre Körpergröße an."
+  },
+  {
+   "name": "Kleidung weiter oder enger",
+   "text": "Wenn das Kleidungsstück nicht mehr optimal sitzt, machen wir es passend."
+  },
+  {
+   "name": "Reparaturen und Ausbesserungen",
+   "text": "Wir nähen offene Nähte zu oder ersetzen defekte Reißverschlüsse an Ihren Sachen."
+  }
+ ],
+ "why": [
+  "Ihre Kleidung hält länger durch unsere Reparaturen",
+  "Sie sparen Geld durch das Ändern statt Neukaufen",
+  "Alles passt wieder perfekt zu Ihrem Körper"
+ ],
+ "cta": "Bringen Sie Ihre Kleidung vorbei oder rufen Sie uns für eine kurze Beratung an.",
+ "source": "ai"
+}

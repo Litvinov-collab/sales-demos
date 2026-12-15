@@ -1,0 +1,25 @@
+{
+ "title": "Enjoy authentic Turkish flavors at Beikos",
+ "subtitle": "We serve traditional Turkish meals in a comfortable setting for lunch or dinner with your family.",
+ "services": [
+  {
+   "name": "Grilled kebabs and meats",
+   "text": "We prepare skewers and meats over an open flame for a smoky taste."
+  },
+  {
+   "name": "Traditional meze appetizers",
+   "text": "Try our selection of small plates made with fresh ingredients and olive oil."
+  },
+  {
+   "name": "Fresh daily bread",
+   "text": "We bake bread every day to serve it warm with your meal."
+  }
+ ],
+ "why": [
+  "Traditional recipes used for every dish",
+  "Relaxed atmosphere for family and friends",
+  "Simple ingredients prepared with care"
+ ],
+ "cta": "Call us or send a message to book your table.",
+ "source": "ai"
+}

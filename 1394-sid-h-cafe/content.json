@@ -1,0 +1,25 @@
+{
+ "title": "Find your favorite coffee at Sidóh",
+ "subtitle": "We serve fresh coffee and simple snacks in a quiet place for you to relax or work.",
+ "services": [
+  {
+   "name": "Freshly roasted coffee",
+   "text": "We brew beans daily so you get a warm cup every time you visit."
+  },
+  {
+   "name": "Simple breakfast snacks",
+   "text": "Grab a pastry or a light bite to go with your morning drink."
+  },
+  {
+   "name": "Quiet workspace",
+   "text": "Bring your laptop or a book and enjoy a calm place to spend time."
+  }
+ ],
+ "why": [
+  "Fresh beans brewed for your taste",
+  "A comfortable space to relax or work",
+  "Simple menu made with care"
+ ],
+ "cta": "Come by Sidóh Cafe to grab a coffee",
+ "source": "ai"
+}

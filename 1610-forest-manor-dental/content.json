@@ -1,0 +1,25 @@
+{
+ "title": "Keep your smile healthy at Forest Manor Dental",
+ "subtitle": "We provide simple dental care for you and your family in Toronto.",
+ "services": [
+  {
+   "name": "Routine dental check-ups",
+   "text": "Regular exams to keep your teeth clean and catch issues early."
+  },
+  {
+   "name": "Tooth fillings",
+   "text": "We treat cavities to help you chew comfortably and avoid pain."
+  },
+  {
+   "name": "Professional teeth cleaning",
+   "text": "Removing plaque and tartar to maintain healthy gums and a bright smile."
+  }
+ ],
+ "why": [
+  "We listen to your concerns and explain everything clearly",
+  "You get straightforward care without any unnecessary pressure",
+  "We focus on your comfort during every appointment"
+ ],
+ "cta": "Call our office or send a message to book an appointment.",
+ "source": "ai"
+}

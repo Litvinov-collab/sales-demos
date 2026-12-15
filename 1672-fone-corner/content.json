@@ -1,0 +1,25 @@
+{
+ "title": "Get your phone working like new again",
+ "subtitle": "We fix screens, batteries, and software issues to help you stay connected every day",
+ "services": [
+  {
+   "name": "Screen repair",
+   "text": "We fix cracked glass and broken displays so you can see clearly again"
+  },
+  {
+   "name": "Battery replacement",
+   "text": "If your phone dies too quickly we can swap in a new battery"
+  },
+  {
+   "name": "Software help",
+   "text": "We assist with updates and getting your settings running smoothly for you"
+  }
+ ],
+ "why": [
+  "We explain repairs in simple language",
+  "Honest advice on what your phone needs",
+  "Helpful support for your device issues"
+ ],
+ "cta": "Message us on WhatsApp to discuss your repair",
+ "source": "ai"
+}

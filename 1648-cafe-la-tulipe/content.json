@@ -1,0 +1,25 @@
+{
+ "title": "Start your morning at Cafe La Tulipe",
+ "subtitle": "We serve simple food and drinks in a quiet space where you can relax or meet friends.",
+ "services": [
+  {
+   "name": "Fresh morning coffee",
+   "text": "We brew coffee using beans roasted for a smooth and balanced taste every day."
+  },
+  {
+   "name": "Light breakfast plates",
+   "text": "Choose from a selection of pastries and simple dishes to start your day right."
+  },
+  {
+   "name": "Afternoon tea and snacks",
+   "text": "Take a break with a warm cup of tea and a small bite to eat."
+  }
+ ],
+ "why": [
+  "Quiet space to work or talk",
+  "Simple menu with ingredients we know",
+  "Friendly atmosphere for all guests"
+ ],
+ "cta": "Send us a message on WhatsApp to reserve a table for your visit.",
+ "source": "ai"
+}
