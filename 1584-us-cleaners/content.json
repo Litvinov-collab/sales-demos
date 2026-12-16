@@ -1,0 +1,25 @@
+{
+ "title": "Keep your clothes clean and ready to wear",
+ "subtitle": "We help you save time by taking care of your laundry so you can focus on your day",
+ "services": [
+  {
+   "name": "Washing and Drying",
+   "text": "We wash, dry, and fold your daily clothes so you do not have to"
+  },
+  {
+   "name": "Dry Cleaning",
+   "text": "Bring in your suits, dresses, and delicate items for thorough cleaning and care"
+  },
+  {
+   "name": "Ironing and Pressing",
+   "text": "We press your shirts and trousers to keep them looking sharp and crisp"
+  }
+ ],
+ "why": [
+  "You get more free time for yourself",
+  "Simple drop off and pick up process",
+  "We handle your laundry with care"
+ ],
+ "cta": "Call us to schedule a drop off",
+ "source": "ai"
+}

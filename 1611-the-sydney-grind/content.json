@@ -1,0 +1,25 @@
+{
+ "title": "Enjoy a fresh coffee with us",
+ "subtitle": "The Sydney Grind offers a quiet space in Toronto to enjoy your daily cup of coffee.",
+ "services": [
+  {
+   "name": "Morning coffee",
+   "text": "Freshly brewed coffee to start your day off right."
+  },
+  {
+   "name": "Breakfast options",
+   "text": "Simple dishes prepared for those who want a quick bite."
+  },
+  {
+   "name": "Relaxing space",
+   "text": "A comfortable place to sit and enjoy your drink."
+  }
+ ],
+ "why": [
+  "Roasted beans ground fresh for every cup",
+  "A calm environment to read or work",
+  "Simple menu focused on flavor"
+ ],
+ "cta": "Call us to place your order for pickup.",
+ "source": "ai"
+}

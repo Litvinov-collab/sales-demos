@@ -1,0 +1,25 @@
+{
+ "title": "Keep your bicycle running smoothly every day",
+ "subtitle": "We help London cyclists with bicycle repairs, tune-ups, and essential parts to keep you riding safely",
+ "services": [
+  {
+   "name": "Bicycle repairs",
+   "text": "We fix flat tires and mechanical issues to get you back on the road"
+  },
+  {
+   "name": "Regular maintenance",
+   "text": "Routine checks to ensure your gears shift smoothly and brakes work properly"
+  },
+  {
+   "name": "Essential parts",
+   "text": "We stock inner tubes, chains, and lights for your daily commute"
+  }
+ ],
+ "why": [
+  "Practical advice for all types of cyclists",
+  "Focus on keeping your bike safe to ride",
+  "Friendly support for your bicycle needs"
+ ],
+ "cta": "Call or email us to book a time for your repair",
+ "source": "ai"
+}

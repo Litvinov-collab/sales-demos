@@ -1,0 +1,25 @@
+{
+ "title": "Pomagamy dbać o zdrowie twojego pupila",
+ "subtitle": "Zadbamy o kondycję psa i kota w spokojnej atmosferze bez zbędnego stresu dla zwierząt",
+ "services": [
+  {
+   "name": "Profilaktyka i szczepienia",
+   "text": "Regularne wizyty pomagają zapobiegać chorobom i utrzymać twojego zwierzaka w dobrym stanie"
+  },
+  {
+   "name": "Diagnostyka i leczenie",
+   "text": "Badamy przyczyny dolegliwości i dobieramy odpowiednie metody leczenia dla psów oraz kotów"
+  },
+  {
+   "name": "Chirurgia miękkich tkanek",
+   "text": "Wykonujemy bezpieczne zabiegi w znieczuleniu, dbając o komfort i spokój twojego podopiecznego"
+  }
+ ],
+ "why": [
+  "Spokojna atmosfera podczas każdej wizyty",
+  "Jasne zasady opieki nad zwierzęciem",
+  "Współpraca z właścicielem w leczeniu"
+ ],
+ "cta": "Zadzwoń do nas, aby umówić wizytę kontrolną dla swojego pupila",
+ "source": "ai"
+}

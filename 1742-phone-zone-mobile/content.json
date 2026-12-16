@@ -1,0 +1,25 @@
+{
+ "title": "Pick your next phone in Dubai",
+ "subtitle": "At Phone Zone Mobile, we help you find the right device for your daily needs.",
+ "services": [
+  {
+   "name": "New mobile phones",
+   "text": "Browse our selection of current mobile phone models."
+  },
+  {
+   "name": "Essential phone accessories",
+   "text": "Pick up cases, chargers, and screen protectors for your device."
+  },
+  {
+   "name": "Device setup help",
+   "text": "We assist with data transfer and setting up your new phone."
+  }
+ ],
+ "why": [
+  "Helpful advice for every visitor",
+  "All essential accessories in stock",
+  "Clear information about every device"
+ ],
+ "cta": "Message us on WhatsApp to check our current stock",
+ "source": "ai"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Evinizdeki su tesisatı sorunlarını çözüyoruz",
+ "subtitle": "İstanbul'da tesisatla ilgili her türlü tamirat ve kurulum işlerinizde destek oluyoruz",
+ "services": [
+  {
+   "name": "Musluk ve batarya tamiri",
+   "text": "Damlayan muslukları veya arızalı bataryaları kısa sürede onarıyoruz"
+  },
+  {
+   "name": "Su kaçağı tespiti",
+   "text": "Evinizde su sızıntısı varsa kaynağını bulup müdahale ediyoruz"
+  },
+  {
+   "name": "Tesisat kurulumu",
+   "text": "Beyaz eşyaların veya mutfak tesisatının bağlantılarını yapıyoruz"
+  }
+ ],
+ "why": [
+  "Sorunları net bir şekilde çözüyoruz",
+  "İhtiyacınız olduğunda bize ulaşabiliyorsunuz",
+  "İşimiz bittiğinde etrafı temiz bırakıyoruz"
+ ],
+ "cta": "Detayları konuşmak için bize WhatsApp üzerinden yazın",
+ "source": "ai"
+}

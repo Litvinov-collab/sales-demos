@@ -1,0 +1,25 @@
+{
+ "title": "Get a fresh haircut at Trendy Cut",
+ "subtitle": "We keep things simple and help you look sharp with a clean cut and a friendly chat.",
+ "services": [
+  {
+   "name": "Classic haircut",
+   "text": "We trim and style your hair to suit your daily look."
+  },
+  {
+   "name": "Beard trim",
+   "text": "Keep your facial hair tidy and shaped with a clean trim."
+  },
+  {
+   "name": "Hair and beard",
+   "text": "A fresh haircut and beard trim to get you feeling ready."
+  }
+ ],
+ "why": [
+  "A calm space to relax while getting cut",
+  "We listen to how you want it",
+  "Honest work that makes you look good"
+ ],
+ "cta": "Send a message to our WhatsApp to book your time.",
+ "source": "ai"
+}
