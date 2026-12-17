@@ -1,0 +1,25 @@
+{
+ "title": "Gear up for your next ride",
+ "subtitle": "Find the motorcycle gear you need for comfort and protection on every trip",
+ "services": [
+  {
+   "name": "Protective jackets",
+   "text": "Select from various styles designed for road safety and comfort"
+  },
+  {
+   "name": "Motorcycle pants",
+   "text": "Durable gear built to handle the road during your daily rides"
+  },
+  {
+   "name": "Riding boots",
+   "text": "Footwear options for better control and protection while on your bike"
+  }
+ ],
+ "why": [
+  "Safety gear for every rider",
+  "Durable materials for long rides",
+  "Practical clothing for motorcycle trips"
+ ],
+ "cta": "Visit our store to try on your new gear",
+ "source": "ai"
+}

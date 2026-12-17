@@ -1,0 +1,25 @@
+{
+ "title": "Enjoy fresh coffee and homemade treats here",
+ "subtitle": "A quiet spot in Manchester for a morning coffee, a quick lunch, or a slow afternoon break.",
+ "services": [
+  {
+   "name": "Coffee and tea",
+   "text": "We serve a range of hot drinks brewed to order for your daily routine."
+  },
+  {
+   "name": "Freshly baked pastries",
+   "text": "Every day we bring out warm goods to enjoy with your favorite beverage."
+  },
+  {
+   "name": "Light lunch options",
+   "text": "Simple sandwiches and salads prepared for a quick bite during your busy day."
+  }
+ ],
+ "why": [
+  "A relaxed space to sit and take a break",
+  "Simple menu with fresh ingredients every day",
+  "Friendly service for everyone who walks through the door"
+ ],
+ "cta": "Send us a message on WhatsApp to reserve your table.",
+ "source": "ai"
+}

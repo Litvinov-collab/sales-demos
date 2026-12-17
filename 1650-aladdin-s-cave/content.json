@@ -1,0 +1,25 @@
+{
+ "title": "Make your living space feel like home",
+ "subtitle": "We help you find comfortable chairs, tables, and cabinets that fit into your daily life",
+ "services": [
+  {
+   "name": "Living room furniture",
+   "text": "Sofas, armchairs, and coffee tables to help you relax at the end of the day"
+  },
+  {
+   "name": "Bedroom essentials",
+   "text": "Bed frames and storage pieces to keep your sleeping space tidy and comfortable for rest"
+  },
+  {
+   "name": "Dining area sets",
+   "text": "Tables and chairs for your family meals or catching up with friends over tea"
+  }
+ ],
+ "why": [
+  "Items chosen for daily comfort",
+  "Simple pieces that fit most rooms",
+  "We help you find what you need"
+ ],
+ "cta": "Message us on WhatsApp to see what is currently in stock",
+ "source": "ai"
+}

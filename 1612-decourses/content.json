@@ -1,0 +1,25 @@
+{
+ "title": "Start your morning right at Decourses",
+ "subtitle": "We serve simple coffee and fresh snacks for your daily routine in Toronto. Drop in and relax.",
+ "services": [
+  {
+   "name": "Morning Coffee",
+   "text": "Choose your favorite roast to start the day or take it to go."
+  },
+  {
+   "name": "Fresh Pastries",
+   "text": "We bake simple treats to pair with your drink whenever you visit us."
+  },
+  {
+   "name": "Quiet Space",
+   "text": "Find a calm corner to catch up on work or chat with a friend."
+  }
+ ],
+ "why": [
+  "Simple menu with fresh ingredients daily",
+  "Relaxed atmosphere for your break",
+  "Drinks prepared when you order"
+ ],
+ "cta": "Stop by the cafe to order your drink or a snack.",
+ "source": "ai"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Keep your car running smooth and safe",
+ "subtitle": "We handle tires, batteries, and general repairs so you can get back to driving around Dallas.",
+ "services": [
+  {
+   "name": "Tire replacement and repair",
+   "text": "We fix flats and install new tires to keep you driving safely on the road."
+  },
+  {
+   "name": "Car battery service",
+   "text": "If your car fails to start, we test and replace batteries on the spot."
+  },
+  {
+   "name": "General auto maintenance",
+   "text": "We perform basic repairs and maintenance to help your vehicle stay in running order."
+  }
+ ],
+ "why": [
+  "Straightforward answers about your car issues",
+  "We explain repairs before we start the work",
+  "Honest work to get you back on the road"
+ ],
+ "cta": "Call us or send a message to schedule your appointment time.",
+ "source": "ai"
+}
