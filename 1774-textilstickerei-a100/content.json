@@ -1,0 +1,25 @@
+{
+ "title": "Custom embroidery for your textiles in Berlin",
+ "subtitle": "We add custom designs to your favorite clothes, uniforms, or fabric items with care.",
+ "services": [
+  {
+   "name": "Custom logo embroidery",
+   "text": "We stitch your company or brand logo onto shirts, jackets, or work uniforms."
+  },
+  {
+   "name": "Personal text embroidery",
+   "text": "Add names, dates, or messages to gifts, towels, or everyday clothing items."
+  },
+  {
+   "name": "Textile repair and patches",
+   "text": "We help cover small damages or add decorative patches to your favorite pieces."
+  }
+ ],
+ "why": [
+  "Helpful advice on thread colors and fabric types",
+  "Clear communication about what is possible on your fabric",
+  "Focus on making your textile items look unique"
+ ],
+ "cta": "Send us a message on WhatsApp to discuss your embroidery project",
+ "source": "ai"
+}

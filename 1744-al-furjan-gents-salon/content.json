@@ -1,0 +1,25 @@
+{
+ "title": "Keep your look fresh and clean",
+ "subtitle": "Visit Al Furjan Gents Salon for a comfortable haircut and beard trim in a relaxed atmosphere",
+ "services": [
+  {
+   "name": "Classic haircut",
+   "text": "A tidy cut that fits your style and keeps things simple"
+  },
+  {
+   "name": "Beard trim and shave",
+   "text": "Clean lines and groomed facial hair to help you look your best"
+  },
+  {
+   "name": "Hair and beard combo",
+   "text": "A full session to freshen up your hair and beard at once"
+  }
+ ],
+ "why": [
+  "No long waiting times",
+  "A relaxed and quiet space",
+  "Straightforward cuts without the fuss"
+ ],
+ "cta": "Book your appointment via WhatsApp to secure your slot",
+ "source": "ai"
+}

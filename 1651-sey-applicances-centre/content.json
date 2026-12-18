@@ -1,0 +1,25 @@
+{
+ "title": "Reliable phone repairs for your needs",
+ "subtitle": "We help keep your devices running so you can stay connected with friends and family.",
+ "services": [
+  {
+   "name": "Screen replacement",
+   "text": "We swap broken screens for new ones so you can see clearly again."
+  },
+  {
+   "name": "Battery replacement",
+   "text": "Bring your phone to us to get a fresh battery fitted."
+  },
+  {
+   "name": "Software troubleshooting",
+   "text": "We help fix common software issues that slow down your phone."
+  }
+ ],
+ "why": [
+  "Your device works properly again",
+  "Clear answers to your questions",
+  "Friendly help with your phone issues"
+ ],
+ "cta": "Call us or visit the shop to book your repair.",
+ "source": "ai"
+}
