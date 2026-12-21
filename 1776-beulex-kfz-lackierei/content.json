@@ -1,0 +1,25 @@
+{
+ "title": "Ihr Auto sieht wieder wie neu aus",
+ "subtitle": "Wir kümmern uns bei Beulex KFZ-Lackierei um Lackschäden und Karosseriearbeiten an Ihrem Fahrzeug in Berlin",
+ "services": [
+  {
+   "name": "Lackreparaturen",
+   "text": "Wir bessern Kratzer und Dellen an Ihrem Autolack sorgfältig aus"
+  },
+  {
+   "name": "Karosseriearbeiten",
+   "text": "Wir bringen die Form Ihres Autos wieder in den ursprünglichen Zustand zurück"
+  },
+  {
+   "name": "Komplettlackierung",
+   "text": "Wir geben Ihrem Fahrzeug mit einer neuen Schicht einen frischen Look"
+  }
+ ],
+ "why": [
+  "Faire Beratung zu allen notwendigen Reparaturarbeiten",
+  "Transparente Einschätzung des anfallenden Arbeitsaufwands",
+  "Direkte Kommunikation ohne unnötige Umwege"
+ ],
+ "cta": "Schreiben Sie uns eine Nachricht für ein unverbindliches Angebot",
+ "source": "ai"
+}

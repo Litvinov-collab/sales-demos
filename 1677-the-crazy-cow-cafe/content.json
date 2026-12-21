@@ -1,0 +1,25 @@
+{
+ "title": "Start your day with a warm breakfast",
+ "subtitle": "We serve simple food, fresh coffee, and welcoming smiles at The Crazy Cow Cafe in Manchester.",
+ "services": [
+  {
+   "name": "Hearty breakfast",
+   "text": "We serve eggs, toast, and pastries to help you start your morning right."
+  },
+  {
+   "name": "Freshly brewed coffee",
+   "text": "Our baristas prepare every cup with care so you can relax and enjoy."
+  },
+  {
+   "name": "Daily lunch specials",
+   "text": "Drop by for a simple sandwich or soup when you need a quick break."
+  }
+ ],
+ "why": [
+  "Fresh ingredients used in every meal",
+  "A quiet space to relax and recharge",
+  "Friendly service that makes you feel welcome"
+ ],
+ "cta": "Message us on WhatsApp to book a table for your next visit.",
+ "source": "ai"
+}
