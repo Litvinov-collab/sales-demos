@@ -1,0 +1,25 @@
+{
+ "title": "Wir schweißen Ihr Auto wieder sicher zusammen",
+ "subtitle": "Bei KFZ-Schweissdienst Estel in Berlin kümmern wir uns um Rostschäden und kaputte Karosserieteile an Ihrem Fahrzeug.",
+ "services": [
+  {
+   "name": "Rostbeseitigung",
+   "text": "Wir entfernen Roststellen fachgerecht und versiegeln die betroffenen Stellen an Ihrem Auto."
+  },
+  {
+   "name": "Rahmenschweißen",
+   "text": "Wir reparieren Risse oder Brüche am Rahmen oder tragenden Teilen Ihres Wagens."
+  },
+  {
+   "name": "Karosseriearbeiten",
+   "text": "Wir setzen Bleche ein und bringen Ihre Karosserie wieder in einen stabilen Zustand."
+  }
+ ],
+ "why": [
+  "Faire und transparente Arbeit an Ihrem Fahrzeug",
+  "Klare Absprachen ohne versteckte Kosten",
+  "Fokus auf solide und haltbare Schweißnähte"
+ ],
+ "cta": "Schreiben Sie uns eine Nachricht oder rufen Sie an, um einen Termin zu vereinbaren.",
+ "source": "ai"
+}

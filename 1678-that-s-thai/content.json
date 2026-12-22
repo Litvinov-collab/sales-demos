@@ -1,0 +1,25 @@
+{
+ "title": "Taste traditional Thai flavors in Manchester",
+ "subtitle": "We prepare Thai food using classic recipes for a comforting meal at That's Thai.",
+ "services": [
+  {
+   "name": "Dine in with us",
+   "text": "Relax in our restaurant and enjoy a warm meal prepared fresh for you."
+  },
+  {
+   "name": "Takeaway meals",
+   "text": "Order your favorite Thai dishes to eat comfortably at home or the office."
+  },
+  {
+   "name": "Spicy curry options",
+   "text": "Choose your preferred spice level for our range of authentic Thai curries."
+  }
+ ],
+ "why": [
+  "Traditional recipes from Thailand",
+  "Ingredients prepared fresh daily",
+  "Relaxed and friendly atmosphere"
+ ],
+ "cta": "Book a table or order takeaway by calling us.",
+ "source": "ai"
+}

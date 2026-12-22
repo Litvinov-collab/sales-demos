@@ -1,0 +1,25 @@
+{
+ "title": "Ubezpieczenia dopasowane do Twoich potrzeb",
+ "subtitle": "Pomagamy wybrać odpowiednią polisę w naszym biurze w Warszawie, unikając skomplikowanych formalności",
+ "services": [
+  {
+   "name": "Ubezpieczenia komunikacyjne",
+   "text": "Polisy OC i AC dla Twojego samochodu, aby jeździć bez zbędnego stresu na drodze"
+  },
+  {
+   "name": "Ubezpieczenia nieruchomości",
+   "text": "Ochrona Twojego domu lub mieszkania przed nieprzewidzianymi zdarzeniami losowymi i awariami"
+  },
+  {
+   "name": "Ubezpieczenia na życie",
+   "text": "Zabezpieczenie finansowe dla Ciebie i Twoich bliskich w razie trudnych sytuacji"
+  }
+ ],
+ "why": [
+  "Wyjaśniamy trudne zapisy prostym językiem",
+  "Pomagamy w wyborze oferty różnych towarzystw",
+  "Zapewniamy wsparcie przy wypełnianiu wniosków"
+ ],
+ "cta": "Zadzwoń lub napisz, aby porozmawiać o wyborze odpowiedniej polisy dla Ciebie",
+ "source": "ai"
+}

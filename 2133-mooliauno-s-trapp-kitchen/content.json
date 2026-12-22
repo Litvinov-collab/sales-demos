@@ -1,0 +1,25 @@
+{
+ "title": "Taste home-cooked meals at Mooliauno’s Trapp Kitchen",
+ "subtitle": "We serve simple, hearty dishes for everyone in New York who needs a good meal",
+ "services": [
+  {
+   "name": "Breakfast plates",
+   "text": "Start your morning with coffee and eggs cooked the way you like them"
+  },
+  {
+   "name": "Lunch specials",
+   "text": "Stop by for sandwiches, soups, and salads made fresh throughout the day"
+  },
+  {
+   "name": "Easy takeout",
+   "text": "Call ahead and we will have your food packed and ready for pickup"
+  }
+ ],
+ "why": [
+  "Fresh ingredients used for every plate",
+  "Relaxed space to sit and eat",
+  "Simple menu with options for everyone"
+ ],
+ "cta": "Call us to place your order or book a table for your visit",
+ "source": "ai"
+}
