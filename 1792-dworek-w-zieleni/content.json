@@ -1,0 +1,25 @@
+{
+ "title": "Stay somewhere calm",
+ "subtitle": "Clean rooms, quiet nights and help with anything about the city.",
+ "services": [
+  {
+   "name": "Rooms",
+   "text": "Solo, couples, families"
+  },
+  {
+   "name": "Breakfast",
+   "text": "Start the day easy"
+  },
+  {
+   "name": "Transfers & tips",
+   "text": "We'll tell you where to go"
+  }
+ ],
+ "why": [
+  "Easy to reach by phone or WhatsApp",
+  "Friendly, attentive service",
+  "Proudly serving Warsaw"
+ ],
+ "cta": "Ask about available rooms on WhatsApp.",
+ "source": "template2"
+}
