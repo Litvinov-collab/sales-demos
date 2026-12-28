@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doner Avenue Burger — донеры, бургеры, хот-доги в Караганде</title>
+<meta name="description" content="Doner Avenue Burger, Караганда. Донеры, бургеры, хот-доги, крылышки. Доставка и вынос 10:00–22:00. Заказ онлайн в WhatsApp.">
+<meta name="theme-color" content="#0d0b08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0b08;--bg2:#17130d;--card:#1d1810;--line:#2e2617;--y:#ffcf1a;--y2:#ffb800;--r:#e4262c;--t:#f6efe2;--m:#b3a58c;--rad:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:1.5;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3,.u{font-family:Unbounded,'Arial Black',Impact,sans-serif;letter-spacing:-.02em;line-height:1.05}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+header.s{background:rgba(13,11,8,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Unbounded,'Arial Black',sans-serif;font-weight:900;font-size:19px}
+.logo b{background:var(--y);color:#111;padding:4px 9px;border-radius:9px;transform:rotate(-4deg);display:inline-block}
+.logo span{color:var(--y)}
+.links{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:15px}
+.links a{opacity:.8;transition:.2s}.links a:hover{opacity:1;color:var(--y)}
+.status{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:7px 12px;border:1px solid var(--line);border-radius:99px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc6a;box-shadow:0 0 0 0 #3ddc6a;animation:pulse 1.8s infinite}
+.status.off .dot{background:var(--r);animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.cartbtn{position:relative;background:var(--y);color:#111;font-weight:800;padding:11px 18px;border-radius:99px;display:flex;gap:8px;align-items:center;transition:.2s}
+.cartbtn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px var(--y)}
+.cartbtn .n{background:#111;color:var(--y);border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+.cartbtn.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.15)}}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:110px 0 60px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:900px;height:900px;right:-250px;top:-150px;background:radial-gradient(circle,rgba(255,207,26,.22),transparent 62%);pointer-events:none}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--y);margin-bottom:22px}
+.tag i{width:28px;height:2px;background:var(--y)}
+.hero h1{font-size:clamp(44px,7.2vw,96px);font-weight:900}
+.hero h1 .y{color:var(--y);display:inline-block}
+.hero h1 .st{-webkit-text-stroke:2px var(--t);color:transparent}
+.hero p.lead{font-size:19px;color:var(--m);max-width:520px;margin:24px 0 34px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 28px;border-radius:99px;font-weight:800;font-size:16px;transition:.25s}
+.btn.p{background:var(--y);color:#111}
+.btn.p:hover{transform:translateY(-3px);box-shadow:0 16px 40px -12px var(--y)}
+.btn.g{border:1.5px solid var(--line);background:rgba(255,255,255,.03)}
+.btn.g:hover{border-color:var(--y);color:var(--y)}
+.facts{display:flex;gap:30px;margin-top:44px;flex-wrap:wrap}
+.facts div b{display:block;font-family:Unbounded,'Arial Black',sans-serif;font-size:26px;color:var(--t)}
+.facts div{color:var(--m);font-size:14px;font-weight:600}
+.stage{position:relative;aspect-ratio:1/1}
+.plate{position:absolute;inset:8%;border-radius:50%;overflow:hidden;box-shadow:0 40px 90px -20px rgba(0,0,0,.9),0 0 0 10px rgba(255,207,26,.08);animation:float 6s ease-in-out infinite}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.ring{position:absolute;inset:0;border:1.5px dashed rgba(255,207,26,.35);border-radius:50%;animation:spin 40s linear infinite}
+.mini{position:absolute;width:30%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid var(--bg);box-shadow:0 20px 40px rgba(0,0,0,.6)}
+.mini img{width:100%;height:100%;object-fit:cover}
+.mini.a{left:-4%;bottom:6%;animation:float 5s ease-in-out infinite .6s}
+.mini.b{right:-2%;top:2%;animation:float 7s ease-in-out infinite 1.2s}
+.badge{position:absolute;right:4%;bottom:10%;background:var(--r);color:#fff;width:118px;height:118px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:Unbounded,'Arial Black',sans-serif;font-weight:800;font-size:13px;line-height:1.15;transform:rotate(12deg);box-shadow:0 18px 40px -10px var(--r);animation:wob 3s ease-in-out infinite}
+.badge b{font-size:24px;display:block}
+@keyframes float{50%{transform:translateY(-16px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes wob{50%{transform:rotate(4deg) scale(1.05)}}
+.steam{position:absolute;top:2%;left:40%;width:20%;height:30%;pointer-events:none}
+.steam span{position:absolute;bottom:0;width:14px;height:70px;border-radius:50%;background:rgba(255,255,255,.16);filter:blur(8px);animation:steam 3.4s ease-in infinite}
+.steam span:nth-child(2){left:40%;animation-delay:1.1s}.steam span:nth-child(3){left:80%;animation-delay:2.2s}
+@keyframes steam{0%{transform:translateY(40px) scaleX(.6);opacity:0}40%{opacity:1}100%{transform:translateY(-80px) scaleX(1.6);opacity:0}}
+
+/* ticker */
+.ticker{background:var(--y);color:#111;transform:rotate(-1.6deg);margin:0 -20px;overflow:hidden;border-block:3px solid #111}
+.ticker div{display:flex;gap:46px;padding:15px 0;white-space:nowrap;animation:tick 26s linear infinite;font-family:Unbounded,'Arial Black',sans-serif;font-weight:800;font-size:20px;width:max-content}
+.ticker div span:nth-child(even){color:var(--r)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:44px;flex-wrap:wrap}
+.sh h2{font-size:clamp(32px,4.6vw,58px);font-weight:900}
+.sh h2 em{font-style:normal;color:var(--y)}
+.sh p{color:var(--m);max-width:420px}
+
+/* hits */
+.hits{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.hit{position:relative;border-radius:var(--rad);overflow:hidden;aspect-ratio:3/4;background:var(--card);cursor:pointer;isolation:isolate}
+.hit img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1);z-index:-2}
+.hit:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.92));z-index:-1}
+.hit:hover img{transform:scale(1.08) rotate(1deg)}
+.hit .in{position:absolute;left:18px;right:18px;bottom:18px}
+.hit h3{font-size:20px;margin-bottom:6px}
+.hit .pr{display:flex;justify-content:space-between;align-items:center}
+.hit .pr b{font-family:Unbounded,'Arial Black',sans-serif;color:var(--y);font-size:19px}
+.plus{width:44px;height:44px;border-radius:50%;background:var(--y);color:#111;font-size:26px;font-weight:800;display:grid;place-items:center;transition:.2s;flex:none}
+.plus:hover{transform:rotate(90deg) scale(1.08)}
+.hit .lbl{position:absolute;top:14px;left:14px;background:var(--r);color:#fff;font-weight:800;font-size:12px;padding:5px 11px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em}
+
+/* menu */
+#menu{background:var(--bg2);border-block:1px solid var(--line)}
+.tabs{position:sticky;top:72px;z-index:20;background:var(--bg2);padding:12px 0;margin-bottom:30px;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{padding:11px 20px;border-radius:99px;border:1.5px solid var(--line);font-weight:800;white-space:nowrap;transition:.2s;font-size:15px}
+.tab.on,.tab:hover{background:var(--y);border-color:var(--y);color:#111}
+.cat{margin-bottom:56px;scroll-margin-top:150px}
+.cat h3{font-size:28px;margin-bottom:22px;display:flex;align-items:center;gap:14px}
+.cat h3 small{font-family:Manrope;font-size:14px;color:var(--m);font-weight:600;letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.item:hover{border-color:rgba(255,207,26,.45);transform:translateY(-4px);box-shadow:0 24px 50px -24px rgba(0,0,0,.9)}
+.item .ph{aspect-ratio:4/3;overflow:hidden;position:relative;background:#120f0a}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.item:hover .ph img{transform:scale(1.06)}
+.item .ph .chip{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);padding:4px 10px;border-radius:99px;font-size:12px;font-weight:800;color:var(--y)}
+.item .bd{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.item h4{font-family:Unbounded,'Arial Black',sans-serif;font-size:16px;font-weight:600;margin-bottom:6px;line-height:1.2}
+.item p{color:var(--m);font-size:13.5px;line-height:1.45;flex:1}
+.item .ft{display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:10px}
+.item .ft b{font-family:Unbounded,'Arial Black',sans-serif;font-size:19px;color:var(--y);white-space:nowrap}
+.var{display:flex;gap:6px;margin-top:12px}
+.var button{padding:6px 12px;border-radius:99px;border:1.5px solid var(--line);font-size:13px;font-weight:800}
+.var button.on{border-color:var(--y);color:var(--y)}
+.qty{display:flex;align-items:center;background:var(--y);color:#111;border-radius:99px;font-weight:800}
+.qty button{width:38px;height:44px;font-size:20px;font-weight:800}
+.qty span{min-width:20px;text-align:center}
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.row{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 12px 12px 16px;transition:.2s}
+.row:hover{border-color:rgba(255,207,26,.45)}
+.row .ic{width:46px;height:46px;border-radius:12px;background:#120f0a;display:grid;place-items:center;font-size:22px;flex:none;overflow:hidden}
+.row .ic img{width:100%;height:100%;object-fit:cover}
+.row .tx{flex:1;min-width:0}
+.row .tx div{font-weight:800;font-size:15px}
+.row .tx small{color:var(--y);font-weight:800}
+.row .plus,.row .qty{transform:scale(.88)}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:28px 24px;position:relative;overflow:hidden}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:Unbounded,'Arial Black',sans-serif;font-weight:900;font-size:64px;color:rgba(255,207,26,.1);position:absolute;right:14px;top:4px}
+.step .e{font-size:34px;margin-bottom:16px}
+.step h4{font-family:Unbounded,'Arial Black',sans-serif;font-size:18px;margin-bottom:8px}
+.step p{color:var(--m);font-size:14.5px}
+
+/* contacts */
+.cgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:22px}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:34px}
+.cbox h3{font-size:30px;margin-bottom:24px}
+.cl{display:grid;gap:18px;margin-bottom:28px}
+.cl div{display:flex;gap:14px;align-items:flex-start}
+.cl .ico{width:46px;height:46px;border-radius:14px;background:rgba(255,207,26,.12);color:var(--y);display:grid;place-items:center;font-size:20px;flex:none}
+.cl small{display:block;color:var(--m);font-size:13px;font-weight:700}
+.cl b{font-size:17px}
+.map{border-radius:var(--rad);overflow:hidden;border:1px solid var(--line);min-height:420px;position:relative}
+.map iframe{width:100%;height:100%;border:0;position:absolute;inset:0;filter:invert(.92) hue-rotate(180deg) saturate(.6)}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--m);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* cart drawer */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);z-index:80;opacity:0;pointer-events:none;transition:.3s}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(460px,100%);background:var(--bg2);border-left:1px solid var(--line);z-index:90;transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:22px}
+.x{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);font-size:20px}
+.db{flex:1;overflow:auto;padding:18px 24px}
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+.ci img,.ci .em{width:56px;height:56px;border-radius:12px;object-fit:cover;flex:none;background:#120f0a;display:grid;place-items:center;font-size:24px}
+.ci .tx{flex:1;min-width:0}
+.ci .tx div{font-weight:800;font-size:14.5px;line-height:1.25}
+.ci .tx small{color:var(--y);font-weight:800}
+.ci .qty{transform:scale(.82);transform-origin:right}
+.empty{text-align:center;color:var(--m);padding:60px 10px}
+.empty div{font-size:54px;margin-bottom:10px}
+.form{display:grid;gap:10px;margin-top:20px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border-radius:14px;padding:4px;border:1px solid var(--line)}
+.seg button{padding:11px;border-radius:11px;font-weight:800}
+.seg button.on{background:var(--y);color:#111}
+.form input,.form textarea{width:100%;background:var(--card);border:1px solid var(--line);color:var(--t);border-radius:14px;padding:14px 16px;font:inherit;outline:none}
+.form input:focus,.form textarea:focus{border-color:var(--y)}
+.form textarea{resize:vertical;min-height:64px}
+.note{font-size:12.5px;color:var(--m)}
+.df{padding:18px 24px 24px;border-top:1px solid var(--line)}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.tot b{font-family:Unbounded,'Arial Black',sans-serif;font-size:26px;color:var(--y)}
+.send{width:100%;justify-content:center;background:#25d366;color:#06240f}
+.send:hover{transform:translateY(-2px);box-shadow:0 14px 36px -12px #25d366}
+.send[disabled]{opacity:.4;pointer-events:none}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;display:none}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,40px);background:var(--t);color:#111;padding:12px 20px;border-radius:99px;font-weight:800;opacity:0;transition:.35s;z-index:100;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.fly{position:fixed;width:60px;height:60px;border-radius:50%;object-fit:cover;z-index:120;pointer-events:none;transition:all .75s cubic-bezier(.5,-.3,.7,1);box-shadow:0 0 0 4px var(--y)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.hero .rv{transition-delay:calc(var(--d,0)*120ms)}
+
+@media(max-width:960px){
+ .links{display:none}.status{margin-left:auto}
+ .hgrid{grid-template-columns:1fr}.stage{max-width:480px;margin:0 auto;width:100%}
+ .hits{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .cgrid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .status{display:none}.nav{gap:10px}.cartbtn{margin-left:auto}.cartbtn .t{display:none}
+ .hero{padding-top:96px}
+ section{padding:76px 0}
+ .hits{gap:12px}.hit h3{font-size:16px}.hit .pr b{font-size:16px}
+ .steps{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr 1fr;gap:12px}
+ .item .bd{padding:12px}.item h4{font-size:13.5px}.item p{display:none}.item .ft b{font-size:15px}
+ .item .ft{flex-direction:column;align-items:stretch}.item .qty{justify-content:space-between}.item .plus{width:100%;border-radius:99px;height:40px;font-size:22px}
+ .facts{gap:20px}.facts div b{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hd">
+ <div class="wrap nav">
+  <a href="#top" class="logo"><b>DONER</b><span>AVENUE</span></a>
+  <nav class="links"><a href="#hits">Хиты</a><a href="#menu">Меню</a><a href="#how">Как заказать</a><a href="#contacts">Контакты</a></nav>
+  <div class="status" id="st"><i class="dot"></i><span id="stt">Открыто до 22:00</span></div>
+  <button class="cartbtn" id="cb" aria-label="Корзина"><span class="t">Корзина</span><span class="n" id="cn">0</span></button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hgrid">
+  <div>
+   <div class="tag rv"><i></i>Семейный ресторан · Караганда</div>
+   <h1 class="rv" style="--d:1">Самые <span class="y">вкусные</span><br>донеры <span class="st">в городе</span></h1>
+   <p class="lead rv" style="--d:2">Хрустящий лаваш, сочное мясо халал, фирменные соусы. Бургеры на бриоши, хот-доги, крылышки. Привезём горячим — или заберите сами.</p>
+   <div class="btns rv" style="--d:3">
+    <a href="#menu" class="btn p">Смотреть меню →</a>
+    <a href="https://wa.me/77001530008" target="_blank" rel="noopener" class="btn g">Написать в WhatsApp</a>
+   </div>
+   <div class="facts rv" style="--d:4">
+    <div><b>10:00–22:00</b>ежедневно</div>
+    <div><b>Халал</b>курица и говядина</div>
+    <div><b>Без алкоголя</b>для всей семьи</div>
+   </div>
+  </div>
+  <div class="stage rv" style="--d:2">
+   <div class="ring"></div>
+   <div class="steam"><span></span><span></span><span></span></div>
+   <div class="plate"><img src="img/doner-chicken.jpg" alt="Донер Doner Avenue"></div>
+   <div class="mini a"><img src="img/burger-beef.jpg" alt="Чизбургер Beef"></div>
+   <div class="mini b"><img src="img/wings.jpg" alt="Крылышки"></div>
+   <div class="badge"><div><b>10–22</b>доставка<br>и вынос</div></div>
+  </div>
+ </div>
+</section>
+
+<div class="ticker"><div id="tk"></div></div>
+
+<section id="hits">
+ <div class="wrap">
+  <div class="sh rv"><h2>Хиты <em>Avenue</em></h2><p>То, за чем к нам возвращаются. Добавьте в корзину одним касанием.</p></div>
+  <div class="hits" id="hitsg"></div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="wrap">
+  <div class="sh rv"><h2>Меню</h2><p>Выберите блюда — корзина посчитает сумму и отправит заказ нам в WhatsApp.</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="cats"></div>
+ </div>
+</section>
+
+<section id="how">
+ <div class="wrap">
+  <div class="sh rv"><h2>Заказ за <em>1 минуту</em></h2><p>Без звонков и ожидания на линии.</p></div>
+  <div class="steps">
+   <div class="step rv"><div class="e">🌯</div><h4>Выберите</h4><p>Добавьте блюда в корзину — сумма считается сразу.</p></div>
+   <div class="step rv"><div class="e">📍</div><h4>Доставка или вынос</h4><p>Укажите адрес или заберите сами на Воинов-Интернационалистов, 33а.</p></div>
+   <div class="step rv"><div class="e">💬</div><h4>Отправьте</h4><p>Заказ уйдёт в наш WhatsApp готовым списком.</p></div>
+   <div class="step rv"><div class="e">🔥</div><h4>Готовим</h4><p>Подтвердим заказ и время — и сразу к плите.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contacts" style="padding-top:0">
+ <div class="wrap cgrid">
+  <div class="cbox rv">
+   <h3>Ждём вас</h3>
+   <div class="cl">
+    <div><span class="ico">📍</span><span><small>Адрес</small><b>Караганда, ул. Воинов-Интернационалистов, 33а</b></span></div>
+    <div><span class="ico">🕙</span><span><small>Время работы</small><b>Ежедневно 10:00–22:00</b></span></div>
+    <div><span class="ico">💬</span><span><small>WhatsApp для заказов</small><b><a href="https://wa.me/77001530008" target="_blank" rel="noopener">+7 700 153 00 08</a></b></span></div>
+    <div><span class="ico">📸</span><span><small>Instagram</small><b><a href="https://instagram.com/doner_avenue_burger" target="_blank" rel="noopener">@doner_avenue_burger</a></b></span></div>
+   </div>
+   <div class="btns">
+    <a class="btn p" href="https://2gis.kz/karaganda/search/%D0%92%D0%BE%D0%B8%D0%BD%D0%BE%D0%B2-%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2%2033%D0%B0" target="_blank" rel="noopener">Маршрут в 2ГИС</a>
+    <a class="btn g" href="tel:+77001530008">Позвонить</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Карта" src="https://www.openstreetmap.org/export/embed.html?bbox=73.03%2C49.76%2C73.16%2C49.83&amp;layer=mapnik"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Doner Avenue Burger · Караганда</span><span>Донеры · Бургеры · Хот-доги · Крылышки</span></div></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="dr" aria-label="Корзина">
+ <div class="dh"><h3>Ваш заказ</h3><button class="x" id="dx" aria-label="Закрыть">✕</button></div>
+ <div class="db" id="db"></div>
+ <div class="df">
+  <div class="tot"><span>Итого</span><b id="tt">0 ₸</b></div>
+  <button class="btn send" id="send">Отправить заказ в WhatsApp</button>
+ </div>
+</aside>
+<button class="cartbtn fab" id="fab"><span>🛒</span><span id="fabt">0 ₸</span></button>
+<div class="toast" id="toast"></div>
+
+<script>
+const WA='77001530008';
+const D='Хрустящий армянский лаваш, сочное обжаренное мясо',V=', свежие помидоры, капуста, картофель фри, фирменный соус';
+const MENU=[
+ {id:'sets',t:'Сеты',s:'выгоднее, чем по отдельности',items:[
+  ['set8','Сет 8',4100,'Донер MAXI с сыром, картофель фри, Coca-Cola 0,5, соус на выбор','set8'],
+  ['set7','Сет 7',4200,'Донер с говядиной и сыром, картофель фри, Coca-Cola 0,5, соус на выбор','set7'],
+  ['set6','Сет 6',3700,'Донер с курицей и сыром, картофель фри, Coca-Cola 0,5, соус на выбор','set6'],
+  ['set5','Сет 5',4000,'Бургер Beef, картофель фри, Coca-Cola 0,5, соус на выбор','set5'],
+  ['set4','Сет 4',3500,'Бургер Chicken, картофель фри, Coca-Cola 0,5, соус на выбор','set4'],
+  ['set2','Сет 2',4500,'Хот-дог классический, наггетсы 6 шт, картофель фри, Coca-Cola 0,5, соус','set2'],
+  ['set1','Сет 1',3100,'Хот-дог классический, картофель фри, Coca-Cola 0,5, соус на выбор','set1'],
+  ['baby','Baby-Box',4100,'Картофель фри, жареные пельмешки, наггетсы 6 шт, Coca-Cola 0,5, соус','babybox'],
+ ]},
+ {id:'doner',t:'Донеры',s:'мясо халал',items:[
+  ['dc','Донер с курицей',1900,D+' курицы'+V,'doner-chicken'],
+  ['dcs','Донер с курицей и сыром',2200,D+' курицы'+V+', сыр','doner-cheese'],
+  ['dcm','Донер Макси с курицей',2300,'Большая порция: '+D.toLowerCase()+' курицы'+V,'doner-maxi'],
+  ['dcms','Донер Макси с курицей и сыром',2600,'Большая порция с курицей и сыром'+V,'doner-maxi'],
+  ['db','Донер с говядиной',2400,D+' говядины'+V,'doner-beef'],
+  ['dbs','Донер с говядиной и сыром',2700,D+' говядины'+V+', сыр','doner-beef'],
+  ['dbm','Донер Макси с говядиной',3000,'Большая порция с говядиной'+V,'doner-beef'],
+  ['dbms','Донер Макси с говядиной и сыром',3300,'Большая порция с говядиной и сыром'+V,'doner-beef'],
+  ['dm','Донер Микс',2300,D+' говядины и курицы'+V,'doner-mix'],
+  ['dms','Донер Микс с сыром',2600,D+' говядины и курицы'+V+', сыр','doner-mix'],
+  ['dmm','Донер Макси Микс',2600,'Большая порция: говядина и курица'+V,'doner-mix'],
+  ['dmms','Донер Макси Микс с сыром',3100,'Большая порция: говядина, курица и сыр'+V,'doner-mix'],
+ ]},
+ {id:'burger',t:'Бургеры и хот-доги',s:'на мягкой бриоши',items:[
+  ['bc','Чизбургер Chicken',2000,'Булочка «Бриошь», стрипсы из куриной грудки в хрустящей панировке, пекинская капуста, помидоры, маринованный огурчик, 2 фирменных соуса','burger-chicken'],
+  ['bb','Чизбургер Beef',2500,'Булочка «Бриошь», сочная котлета из отборной говядины, пекинская капуста, помидоры, маринованный огурчик, 2 фирменных соуса','burger-beef'],
+  ['hd','Хот-дог Chicken',1600,'Хрустящая булочка, свежеобжаренная куриная сосиска, свежие помидоры, пекинская капуста, морковь, соусы','hotdog'],
+ ]},
+ {id:'wings',t:'Крылышки',s:'Фрайд или Острые',items:[
+  ['w250','Крылышки Chicken 250 г',2000,'Хрустящие крылышки в панировке. Классический вкус, с которого всё начинается','wings',1],
+  ['w500','Крылышки Chicken 500 г',4000,'Порция побольше — на двоих','wings',1],
+  ['w1k','Крылышки Chicken 1 кг',6450,'Большая порция для компании','wings',1],
+ ]},
+ {id:'fry',t:'Фритюр и салаты',s:'',items:[
+  ['ff','Картофель фри',900,'Золотистый, хрустящий','fries'],
+  ['pel','Пельмешки',1200,'Пельмешки с куриным фаршем, жареные во фритюре','pelmeni'],
+  ['n6','Наггетсы 6 шт',1400,'Наггетсы из куриного филе в хрустящей панировке','nuggets'],
+  ['n10','Наггетсы 10 шт',1700,'Наггетсы из куриного филе в хрустящей панировке','nuggets10'],
+  ['cs','Сырные палочки',1500,'Тягучий сыр в хрустящей панировке','cheese-sticks'],
+  ['sg','Салат «Греческий»',1600,'Листья салата, болгарский перец, огурцы, помидоры, маслины, сыр «Фета», фирменная заправка','greek'],
+  ['sc','Салат «Цезарь»',2200,'Листья салата, копчёная куриная грудка, помидоры «Черри», варёные яйца, сыр, фирменный соус','caesar'],
+ ]},
+];
+const DRINKS=[['cc25','Coca-Cola 0,25 стекло',600],['cc05','Coca-Cola 0,5',600],['cc1','Coca-Cola 1 л',900],['pp25','Pepsi 0,25 стекло',600],['pp05','Pepsi 0,5',500],['pp1','Pepsi 1 л',900],['sp05','Sprite 0,5',600],['sp1','Sprite 1 л',900],['fa05','Fanta 0,5',600],['fa1','Fanta 1 л',750],['ft05','Fuse Tea 0,5',450],['ft1','Fuse Tea 1 л',800],['pg05','Piko виноград 0,5',600],['pg1','Piko виноград 1 л',850],['po05','Piko апельсин 0,5',600],['po1','Piko апельсин 1 л',850],['dz33','Dizzy 0,33 стекло',500],['dz45','Dizzy 0,45 банка',600],['ay','Айран',400,'ayran'],['ba1','Bon Aqua 1 л',500],['asu','ASU 0,5',350]];
+const ADDS=[['pep','Перчик в донер',200],['hz','Соус Heinz',0,'Томатный, Барбекю, Кисло-сладкий, Чесночный, Сырный, Терияки'],['chili','Соус Чили',0],['hot','Острый соус в донер',0]];
+const HITS=[['dcs','Хит'],['bb','Сочный'],['set8','Выгодно'],['w250','Хруст']];
+
+const P={};
+MENU.forEach(c=>c.items.forEach(([id,n,p,d,img,v])=>P[id]={n,p,d,img,v}));
+DRINKS.forEach(([id,n,p,img])=>P[id]={n,p,img,e:'🥤'});
+ADDS.forEach(([id,n,p,d])=>P[id]={n,p,d,e:'🌶️'});
+const fmt=n=>n.toLocaleString('ru-RU').replace(/,/g,' ')+' ₸';
+const $=s=>document.querySelector(s);
+let cart={},mode='delivery',form={};
+try{const s=JSON.parse(localStorage.getItem('avenue_cart')||'{}');cart=s.cart||{};form=s.form||{};mode=s.mode||mode}catch(e){}
+const save=()=>{try{localStorage.setItem('avenue_cart',JSON.stringify({cart,mode,form}))}catch(e){}};
+const key=(id,vr)=>vr?id+'|'+vr:id;
+const priceOf=(id,vr)=>id==='w1k'&&vr==='Острые'?7500:P[id].p;
+const varSel={};
+
+function qtyHtml(k){const q=cart[k]||0;return q?`<div class="qty"><button data-m="${k}" aria-label="Меньше">−</button><span>${q}</span><button data-a="${k}" aria-label="Больше">+</button></div>`:`<button class="plus" data-a="${k}" aria-label="В корзину">+</button>`}
+function itemKey(id){return P[id].v?key(id,varSel[id]||'Фрайд'):id}
+
+function render(){
+ $('#hitsg').innerHTML=HITS.map(([id,l])=>{const it=P[id];return `<div class="hit rv" data-go="${id}"><span class="lbl">${l}</span><img src="img/${it.img}.jpg" alt="${it.n}" loading="lazy"><div class="in"><h3>${it.n}</h3><div class="pr"><b>${fmt(it.p)}</b><span data-q="${itemKey(id)}">${qtyHtml(itemKey(id))}</span></div></div></div>`}).join('');
+ $('#tabs').innerHTML=[...MENU.map(c=>[c.id,c.t]),['drinks','Напитки'],['adds','Соусы и добавки']].map(([id,t],i)=>`<a class="tab${i?'':' on'}" href="#c-${id}">${t}</a>`).join('');
+ $('#cats').innerHTML=MENU.map(c=>`<div class="cat" id="c-${c.id}"><h3>${c.t}${c.s?` <small>${c.s}</small>`:''}</h3><div class="grid">${c.items.map(([id])=>card(id)).join('')}</div></div>`).join('')
+ +`<div class="cat" id="c-drinks"><h3>Напитки</h3><div class="rows">${DRINKS.map(([id])=>row(id)).join('')}</div></div>`
+ +`<div class="cat" id="c-adds"><h3>Соусы и добавки <small>цену соусов подтвердим при заказе</small></h3><div class="rows">${ADDS.map(([id])=>row(id)).join('')}</div></div>`;
+ observe();
+}
+function card(id){const it=P[id],k=itemKey(id);const pr=priceOf(id,varSel[id]||'Фрайд');
+ return `<div class="item rv" id="i-${id}"><div class="ph"><img src="img/${it.img}.jpg" alt="${it.n}" loading="lazy">${it.p>=3500&&id.startsWith('set')||id==='baby'?'<span class="chip">с напитком</span>':''}</div><div class="bd"><h4>${it.n}</h4><p>${it.d}</p>${it.v?`<div class="var">${['Фрайд','Острые'].map(v=>`<button data-v="${id}|${v}" class="${(varSel[id]||'Фрайд')===v?'on':''}">${v}</button>`).join('')}</div>`:''}<div class="ft"><b>${fmt(pr)}</b><span data-q="${k}">${qtyHtml(k)}</span></div></div></div>`}
+function row(id){const it=P[id];return `<div class="row rv"><div class="ic">${it.img?`<img src="img/${it.img}.jpg" alt="">`:it.e}</div><div class="tx"><div>${it.n}</div><small>${it.p?fmt(it.p):(it.d||'цена при заказе')}</small></div><span data-q="${id}">${qtyHtml(id)}</span></div>`}
+
+function refreshQty(){document.querySelectorAll('[data-q]').forEach(el=>el.innerHTML=qtyHtml(el.dataset.q))}
+function lines(){return Object.entries(cart).filter(([,q])=>q>0).map(([k,q])=>{const[id,vr]=k.split('|');const it=P[id];return{k,id,vr,q,n:it.n+(vr?' ('+vr+')':''),p:priceOf(id,vr),img:it.img,e:it.e}})}
+function total(){return lines().reduce((s,l)=>s+l.p*l.q,0)}
+function updCart(bump){
+ const ls=lines(),n=ls.reduce((s,l)=>s+l.q,0),t=total();
+ $('#cn').textContent=n;$('#tt').textContent=fmt(t);$('#fabt').textContent=fmt(t);
+ $('#fab').style.display=n&&innerWidth<960?'flex':'none';
+ if(bump){$('#cb').classList.remove('bump');void $('#cb').offsetWidth;$('#cb').classList.add('bump')}
+ const db=$('#db');
+ if(!n){db.innerHTML='<div class="empty"><div>🌯</div>Корзина пока пустая.<br>Загляните в меню — там вкусно.</div>';$('#send').disabled=true;save();return}
+ $('#send').disabled=false;
+ db.innerHTML=ls.map(l=>`<div class="ci">${l.img?`<img src="img/${l.img}.jpg" alt="">`:`<span class="em">${l.e}</span>`}<div class="tx"><div>${l.n}</div><small>${l.p?fmt(l.p*l.q):'цена при заказе'}</small></div>${qtyHtml(l.k)}</div>`).join('')
+ +`<div class="form"><div class="seg"><button data-mode="delivery" class="${mode==='delivery'?'on':''}">🛵 Доставка</button><button data-mode="pickup" class="${mode==='pickup'?'on':''}">🛍️ Самовывоз</button></div>
+ <input id="fn" placeholder="Ваше имя" value="${esc(form.name)}" autocomplete="name">
+ <input id="fp" placeholder="Телефон" value="${esc(form.phone)}" inputmode="tel" autocomplete="tel">
+ ${mode==='delivery'?`<input id="fa" placeholder="Адрес: улица, дом, квартира" value="${esc(form.addr)}" autocomplete="street-address">`:''}
+ <textarea id="fc" placeholder="Комментарий: соус, без лука, сдача с…">${esc(form.com)}</textarea>
+ <div class="note">${mode==='delivery'?'Стоимость и время доставки подтвердим в WhatsApp.':'Заберите заказ: ул. Воинов-Интернационалистов, 33а.'} Оплата при получении.</div></div>`;
+ save();
+}
+const esc=s=>(s||'').replace(/[&"<>]/g,c=>({'&':'&amp;','"':'&quot;','<':'&lt;','>':'&gt;'}[c]));
+
+function fly(from){const img=from.closest('.item,.hit,.row')?.querySelector('img');if(!img)return;const r=img.getBoundingClientRect(),t=(innerWidth<960&&$('#fab').style.display!=='none'?$('#fab'):$('#cb')).getBoundingClientRect();const f=document.createElement('img');f.src=img.src;f.className='fly';f.style.left=r.left+r.width/2-30+'px';f.style.top=r.top+r.height/2-30+'px';document.body.appendChild(f);requestAnimationFrame(()=>{f.style.left=t.left+t.width/2-15+'px';f.style.top=t.top+t.height/2-15+'px';f.style.width=f.style.height='30px';f.style.opacity='.4'});setTimeout(()=>f.remove(),800)}
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1600)}
+
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-a]'),m=e.target.closest('[data-m]'),v=e.target.closest('[data-v]'),md=e.target.closest('[data-mode]');
+ if(a){e.stopPropagation();const k=a.dataset.a;const first=!cart[k];cart[k]=(cart[k]||0)+1;if(first){fly(a);toast('Добавлено: '+P[k.split('|')[0]].n)}refreshQty();updCart(true);return}
+ if(m){e.stopPropagation();const k=m.dataset.m;cart[k]--;if(cart[k]<=0)delete cart[k];refreshQty();updCart();return}
+ if(v){const[id,vv]=v.dataset.v.split('|');varSel[id]=vv;const el=$('#i-'+id);el.outerHTML=card(id);$('#i-'+id).classList.add('in');return}
+ if(md){readForm();mode=md.dataset.mode;updCart();return}
+ const h=e.target.closest('[data-go]');if(h){$('#i-'+h.dataset.go)?.scrollIntoView({behavior:'smooth',block:'center'})}
+});
+function readForm(){form={name:$('#fn')?.value,phone:$('#fp')?.value,addr:$('#fa')?.value??form.addr,com:$('#fc')?.value}}
+document.addEventListener('input',e=>{if(e.target.closest('.form')){readForm();save()}});
+const open=()=>{$('#dr').classList.add('on');$('#ov').classList.add('on')},close=()=>{$('#dr').classList.remove('on');$('#ov').classList.remove('on')};
+$('#cb').onclick=open;$('#fab').onclick=open;$('#dx').onclick=close;$('#ov').onclick=close;
+addEventListener('keydown',e=>e.key==='Escape'&&close());
+
+$('#send').onclick=()=>{
+ readForm();
+ if(!form.name||!form.phone){toast('Укажите имя и телефон');(!form.name?$('#fn'):$('#fp')).focus();return}
+ if(mode==='delivery'&&!form.addr){toast('Укажите адрес доставки');$('#fa').focus();return}
+ const ls=lines();
+ let msg='Здравствуйте! Заказ с сайта Doner Avenue:\n\n'+ls.map((l,i)=>`${i+1}. ${l.n} × ${l.q}${l.p?' — '+fmt(l.p*l.q):''}`).join('\n')
+ +`\n\nИтого: ${fmt(total())}${ls.some(l=>!l.p)?' + соусы':''}\n${mode==='delivery'?'🛵 Доставка: '+form.addr:'🛍️ Самовывоз'}\nИмя: ${form.name}\nТелефон: ${form.phone}`+(form.com?`\nКомментарий: ${form.com}`:'');
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');
+};
+
+/* открыто/закрыто — по времени Караганды */
+function status(){let h,mi;try{const p=new Intl.DateTimeFormat('ru-RU',{timeZone:'Asia/Almaty',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());h=+p.find(x=>x.type==='hour').value;mi=+p.find(x=>x.type==='minute').value}catch(e){const d=new Date();h=d.getHours();mi=d.getMinutes()}
+ const on=h>=10&&h<22,st=$('#st');st.classList.toggle('off',!on);
+ $('#stt').textContent=on?(h===21?`Открыто ещё ${60-mi} мин`:'Открыто до 22:00'):'Закрыто · откроемся в 10:00';}
+status();setInterval(status,60000);
+
+const tk=['ДОНЕРЫ','БУРГЕРЫ','ХОТ-ДОГИ','КРЫЛЫШКИ','ХАЛАЛ','ДОСТАВКА И ВЫНОС','10:00–22:00','КАРАГАНДА'];
+$('#tk').innerHTML=[...tk,...tk,...tk,...tk].map(t=>`<span>${t} ✦</span>`).join('');
+
+let io;function observe(){io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el))}
+addEventListener('scroll',()=>{$('#hd').classList.toggle('s',scrollY>30);
+ let cur=null;document.querySelectorAll('.cat').forEach(c=>{if(c.getBoundingClientRect().top<200)cur=c.id});
+ document.querySelectorAll('.tab').forEach(t=>{const on=t.getAttribute('href')==='#'+cur;if(on&&!t.classList.contains('on')){t.classList.add('on');const tb=$('#tabs');tb.scrollTo({left:t.offsetLeft-tb.clientWidth/2+t.offsetWidth/2,behavior:'smooth'})}else if(!on)t.classList.remove('on')});
+ if(cur===null)document.querySelector('.tab')?.classList.add('on');
+},{passive:true});
+addEventListener('resize',()=>updCart());
+render();updCart();
+</script>
+</body>
+</html>
